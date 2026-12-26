@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress'
 
-const SITE_URL = 'https://saeedx302.github.io/Sidelo-Installer-Website/'
+const SITE_URL = 'https://sidelo.tsunstudio.cv/'
 
 function pageCanonicalUrl(page: string): string {
   const normalized = page.replace(/\\/g, '/')
@@ -26,21 +26,21 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Sidelo Installer' }],
     ['meta', { property: 'og:description', content: 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.' }],
-    ['meta', { property: 'og:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
+    ['meta', { property: 'og:image', content: 'https://sidelo.tsunstudio.cv/sidelo-logo.png' }],
     ['meta', { property: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { property: 'twitter:title', content: 'Sidelo Installer' }],
     ['meta', { property: 'twitter:description', content: 'Install. Manage. Control.' }],
-    ['meta', { property: 'twitter:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
+    ['meta', { property: 'twitter:image', content: 'https://sidelo.tsunstudio.cv/sidelo-logo.png' }],
 
     // Preconnect to external resources
     ['link', { rel: 'preconnect', href: 'https://github.com' }],
     ['link', { rel: 'dns-prefetch', href: 'https://github.com' }],
 
     // Icon
-    ['link', { rel: 'icon', href: '/Sidelo-Installer-Website/favicon.svg', type: 'image/svg+xml' }],
-    ['link', { rel: 'icon', href: '/Sidelo-Installer-Website/favicon.png', type: 'image/png' }],
-    ['link', { rel: 'shortcut icon', href: '/Sidelo-Installer-Website/favicon.png' }],
-    ['link', { rel: 'apple-touch-icon', href: '/Sidelo-Installer-Website/apple-touch-icon.png' }],
+    ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'icon', href: '/favicon.png', type: 'image/png' }],
+    ['link', { rel: 'shortcut icon', href: '/favicon.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
 
     // JSON-LD Structured Data
     ['script', { type: 'application/ld+json' }, JSON.stringify({
@@ -50,8 +50,8 @@ export default defineConfig({
       'description': 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.',
       'applicationCategory': 'UtilitiesApplication',
       'operatingSystem': 'Android',
-      'url': 'https://saeedx302.github.io/Sidelo-Installer-Website/',
-      'image': 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png',
+      'url': 'https://sidelo.tsunstudio.cv/',
+      'image': 'https://sidelo.tsunstudio.cv/sidelo-logo.png',
       'author': {
         '@type': 'Organization',
         'name': 'TSun Studio'
@@ -59,14 +59,14 @@ export default defineConfig({
     })],
 
     // Sitemap and RSS feed links
-    ['link', { rel: 'sitemap', href: '/Sidelo-Installer-Website/sitemap.xml' }]
+    ['link', { rel: 'sitemap', href: '/sitemap.xml' }]
   ],
-  base: '/Sidelo-Installer-Website/',
+  base: '/',
   title: "Sidelo",
   description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.",
 
   sitemap: {
-    hostname: 'https://saeedx302.github.io/Sidelo-Installer-Website/',
+    hostname: 'https://sidelo.tsunstudio.cv/',
     lastmodDateOnly: false
   },
 

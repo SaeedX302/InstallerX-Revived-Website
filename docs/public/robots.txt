@@ -11,4 +11,4 @@ Disallow: /node_modules/
 Crawl-delay: 1
 
 # Specify sitemap location
-Sitemap: https://saeedx302.github.io/Sidelo-Installer-Website/sitemap.xml
+Sitemap: https://sidelo.tsunstudio.cv/sitemap.xml
