@@ -129,4 +129,6 @@
   --vp-code-block-bg: #111111;
   --vp-code-bg: #1d1d1d;
   --vp-code-color: #ececec;
+  --vp-code-link-color: #f5f5f5;
+  --vp-code-line-highlight-color: rgba(245, 245, 245, 0.08);
 }

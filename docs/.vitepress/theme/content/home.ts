@@ -356,7 +356,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { title: '用户配置文件', body: '按来源规则、授权器、安装标记与批量安装。', href: '/zh/guide/profiles' },
       { title: '系统集成', body: '默认安装器锁定、InxLocker 与系统包管理器模式。', href: '/zh/guide/system-integration' }
     ],
-    footerNote: 'Sidelo by TSun Studio。基于 InstallerX Revived。基于 GPL-3.0 协议发布。',
+    footerNote: 'Sidelo by TSun Studio。基于 InstallerX Revived。遵循 GPL-3.0 协议发布。',
     footerLinks: [
       { label: '指南', href: '/zh/guide/intro' },
       { label: '常见问题', href: '/zh/guide/faq' },
