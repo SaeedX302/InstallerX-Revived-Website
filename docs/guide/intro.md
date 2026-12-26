@@ -5,7 +5,7 @@ description: Learn about Sidelo Installer - a modern, feature-rich Android packa
 
 # What is Sidelo Installer?
 
-Sidelo Installer is a modern, feature-rich package installer for Android. Based on InstallerX Revived, it is designed to replace the often lackluster default package installers found in customized Android ROMs.
+Sidelo Installer is a modern, feature-rich package installer for Android. It is designed to replace the often lackluster default package installers found in customized Android ROMs.
 
 It leverages native Android APIs to provide a seamless installation experience while offering advanced features for power users, such as root-based installation, batch processing, and extensive format support.
 
@@ -42,5 +42,4 @@ See [Getting Started](/guide/quick-start).
 
 ## Discussion
 
-* **Telegram:** [@installerx_revived](https://t.me/installerx_revived)
 * **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions)

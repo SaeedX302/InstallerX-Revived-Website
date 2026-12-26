@@ -36,7 +36,6 @@ Sidelo 现以单一 APK 发布。网络访问由应用设置控制；流式模�
 * **适用人群：** 想要尝鲜新功能但需要相对稳定性的用户。
 * **下载地址：**
     * [GitHub Releases (Pre-release)](https://github.com/SaeedX302/Sidelo-Installer/releases)
-    * [Telegram 频道](https://t.me/installerx_revived) (自动同步)
 
 ### 3. 开发版 (Dev Builds / CI)
 由 `dev` 分支自动构建。包含绝对最新的代码。

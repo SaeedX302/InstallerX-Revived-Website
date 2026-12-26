@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Sidelo Installer
-description: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。基于 InstallerX Revived。"
+description: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。"
 
 head:
   - - meta
@@ -12,5 +12,5 @@ head:
       content: "Sidelo Installer"
   - - meta
     - property: og:description
-      content: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。基于 InstallerX Revived。"
+      content: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。"
 ---

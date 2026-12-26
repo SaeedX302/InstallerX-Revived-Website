@@ -41,7 +41,6 @@ Automatically built and released when features are merged into the `main` branch
 * **Best for:** Users who want new features early but need relative stability.
 * **Download:**
     * [GitHub Releases (Pre-release)](https://github.com/SaeedX302/Sidelo-Installer/releases)
-    * [Telegram Channel](https://t.me/installerx_revived) (Synced automatically)
 
 ### 3. Dev Builds (CI/CD)
 Automatically built from the `dev` branch. Contains the absolute latest code.
