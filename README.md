@@ -14,6 +14,7 @@ The site includes:
 
 - English documentation
 - Simplified Chinese documentation
+- A custom VitePress theme with a product landing page and unified docs styling
 - User guides and installation instructions
 - Feature explanations and FAQ pages
 
@@ -48,7 +49,8 @@ npm run docs:preview
 ```text
 .
 ├── docs/                         # VitePress documentation source
-│   ├── .vitepress/               # Site configuration and theme settings
+│   ├── .vitepress/               # Site configuration and custom theme
+│   │   └── theme/                # Custom Vue theme, landing page, and styles
 │   ├── guide/                    # English documentation
 │   └── zh/                       # Simplified Chinese documentation
 ├── .github/workflows/            # GitHub Pages deployment workflow
