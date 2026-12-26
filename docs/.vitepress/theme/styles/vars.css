@@ -1,6 +1,6 @@
 :root {
-  --ix-font-sans: "Outfit", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  --ix-font-display: "Fraunces", "Noto Serif SC", "Songti SC", "Source Han Serif SC", serif;
+  --ix-font-sans: "Outfit", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --ix-font-display: "Fraunces", "Songti SC", "Source Han Serif SC", "Noto Serif SC", serif;
   --ix-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --ix-lime: #cbeea5;
@@ -60,6 +60,8 @@
   --vp-button-brand-hover-bg: var(--ix-olive-strong);
   --vp-button-brand-active-bg: #243812;
   --vp-button-brand-text: #f7fbef;
+  --vp-local-search-highlight-bg: var(--vp-c-brand-1);
+  --vp-local-search-highlight-text: var(--vp-button-brand-text);
 
   --vp-nav-height: 68px;
   --vp-sidebar-width: 280px;
@@ -130,6 +132,8 @@
   --vp-button-brand-hover-bg: #ddf6c0;
   --vp-button-brand-active-bg: #b7dc8d;
   --vp-button-brand-text: #14200e;
+  --vp-local-search-highlight-bg: var(--vp-c-brand-1);
+  --vp-local-search-highlight-text: var(--vp-button-brand-text);
 
   --vp-code-block-bg: #10160e;
   --vp-code-bg: #1c2619;

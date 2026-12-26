@@ -366,6 +366,10 @@
   padding: 22px 20px;
 }
 
+.ix-auth-panel[hidden] {
+  display: none;
+}
+
 .ix-auth-summary {
   margin: 0 0 14px;
   font-size: 1.02rem;
@@ -399,7 +403,7 @@
   display: inline-block;
   margin-bottom: 12px;
   color: var(--vp-c-brand-1);
-  font-weight: 750;
+  font-weight: 700;
   letter-spacing: 0.08em;
 }
 

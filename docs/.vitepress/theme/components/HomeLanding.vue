@@ -80,7 +80,7 @@ function href(path: string) {
       </div>
     </section>
 
-    <section class="ix-stats" aria-label="Highlights">
+    <section class="ix-stats" :aria-label="locale === 'zh' ? '亮点' : 'Highlights'">
       <article v-for="stat in copy.stats" :key="stat.value">
         <strong>{{ stat.value }}</strong>
         <span>{{ stat.label }}</span>
