@@ -1,5 +1,16 @@
 import { defineConfig } from 'vitepress'
 
+const SITE_URL = 'https://saeedx302.github.io/Sidelo-Installer-Website/'
+
+function pageCanonicalUrl(page: string): string {
+  const normalized = page.replace(/\\/g, '/')
+  if (normalized === '404.md' || normalized === 'index.md') return SITE_URL
+  if (normalized.endsWith('/index.md')) {
+    return SITE_URL + normalized.slice(0, -'index.md'.length)
+  }
+  return SITE_URL + normalized.replace(/\.md$/, '.html')
+}
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   // --- 全局通用配置 (Global Config) ---
@@ -13,18 +24,13 @@ export default defineConfig({
     ['meta', { name: 'author', content: 'TSun Studio' }],
     ['meta', { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:url', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
     ['meta', { property: 'og:title', content: 'Sidelo Installer' }],
     ['meta', { property: 'og:description', content: 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.' }],
     ['meta', { property: 'og:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
     ['meta', { property: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { property: 'twitter:url', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
     ['meta', { property: 'twitter:title', content: 'Sidelo Installer' }],
     ['meta', { property: 'twitter:description', content: 'Install. Manage. Control.' }],
     ['meta', { property: 'twitter:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
-
-    // Canonical URL
-    ['link', { rel: 'canonical', href: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
 
     // Preconnect to external resources
     ['link', { rel: 'preconnect', href: 'https://github.com' }],
@@ -65,6 +71,15 @@ export default defineConfig({
   },
 
   lastUpdated: true,
+
+  transformHead({ page }) {
+    const url = pageCanonicalUrl(page)
+    return [
+      ['meta', { property: 'og:url', content: url }],
+      ['meta', { property: 'twitter:url', content: url }],
+      ['link', { rel: 'canonical', href: url }]
+    ]
+  },
 
   // 默认语言 (当不匹配任何路径时)
   lang: 'en-US',
