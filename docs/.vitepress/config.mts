@@ -6,7 +6,10 @@ export default defineConfig({
   head: [
     ['meta', { charset: 'utf-8' }],
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1' }],
-    ['meta', { name: 'theme-color', content: '#3c3c3c' }],
+    ['meta', { name: 'theme-color', content: '#3f5a24' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
+    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
+    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@600;700&family=Outfit:wght@400;500;600;700&display=swap' }],
 
     // SEO Meta Tags
     ['meta', { name: 'keywords', content: 'InstallerX, Android installer, APK installer, XAPK, APKS, package manager, app installation' }],
@@ -71,6 +74,8 @@ export default defineConfig({
   themeConfig: {
     // 全局共享的主题配置 (Logo, 社交链接, 搜索)
     // 这些不需要根据语言改变
+    logo: '/ic_launcher.svg',
+    siteTitle: 'InstallerX Revived',
     socialLinks: [
       { icon: 'github', link: 'https://github.com/wxxsfxyzm/InstallerX-Revived' },
       { icon: 'telegram', link: 'https://t.me/installerx_revived' }
@@ -112,7 +117,8 @@ export default defineConfig({
         // 英文导航栏
         nav: [
           { text: 'Home', link: '/' },
-          { text: 'Guide', link: '/guide/intro' }
+          { text: 'Guide', link: '/guide/intro' },
+          { text: 'Download', link: 'https://github.com/wxxsfxyzm/InstallerX-Revived/releases/latest' }
         ],
 
         // 英文侧边栏
@@ -185,7 +191,8 @@ export default defineConfig({
         // 中文导航栏
         nav: [
           { text: '首页', link: '/zh/' },
-          { text: '指南', link: '/zh/guide/intro' }
+          { text: '指南', link: '/zh/guide/intro' },
+          { text: '下载', link: 'https://github.com/wxxsfxyzm/InstallerX-Revived/releases/latest' }
         ],
 
         // 中文侧边栏 (链接路径都要加 /zh/ 前缀)
