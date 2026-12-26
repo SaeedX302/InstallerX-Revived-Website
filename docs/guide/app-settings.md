@@ -1,6 +1,6 @@
 ---
-title: App Settings - InstallerX Revived
-description: Configure app settings in InstallerX Revived for optimal installation experience
+title: App Settings - Sidelo Installer
+description: Configure app settings in Sidelo Installer for optimal installation experience
 ---
 
 # App Settings
@@ -12,7 +12,7 @@ App settings provide you with a wealth of customization options, allowing you to
 Customize the look and feel of the app.
 
 ### UI Engine
-InstallerX Revived offers two UI engines for you to choose from:
+Sidelo Installer offers two UI engines for you to choose from:
 *   **Google Material 3**: A modern Android UI based on Material 3 Expressive.
 *   **Miuix**: A HyperOS-like UI style with optional custom colors where supported.
 
@@ -29,9 +29,9 @@ You can choose the source for the icons displayed in the installation dialog:
 *   **Use System Icon Pack**: If you have a third-party icon pack installed, you can select this option to make the icons in the app list consistent with your system icons. This is tested working on HyperOS and OneUI.
 
 ### Hide App Icon
-You can hide InstallerX's launcher icon and open settings with the dial code `*#*#46789#*#*`. You can also add InstallerX's Quick Settings tile and open settings directly from the system quick toggles.
+You can hide Sidelo's launcher icon and open settings with the dial code `*#*#46789#*#*`. You can also add Sidelo's Quick Settings tile and open settings directly from the system quick toggles.
 
-If InstallerX was installed through a module, you can also launch settings from the KernelSU action entry. Confirm that you can access settings before hiding the icon. On Android 10+, some systems may still show a placeholder icon that opens the app details page.
+If Sidelo was installed through a module, you can also launch settings from the KernelSU action entry. Confirm that you can access settings before hiding the icon. On Android 10+, some systems may still show a placeholder icon that opens the app details page.
 
 ---
 
@@ -48,17 +48,17 @@ Installer settings collect global behavior for the installation flow. The curren
 
 * **Dialog Settings:** Control the extended menu, smart suggestions, whether dismissing the dialog cancels installation, automatic background install, long-press background install, and tapping the app icon to share the package. In the Miuix UI, this page also controls whether the install file path and install initiator are shown.
 * **Notification Settings:** Choose Standard Notification, Live Activity, or Xiaomi Super Island for install progress. Super Island options include bypass restriction, XMSF blocking interval, and outer glow. Notification preferences also include showing the dialog when tapping a notification and auto-clearing success notifications.
-* **Authorizer Tweaks:** Fine-tune authorizer-specific behavior. In system installer mode, InstallerX can always use root for privileged tasks such as module flashing or file deletion. In user app mode, it can try installing without user action and adjust the close-session countdown.
+* **Authorizer Tweaks:** Fine-tune authorizer-specific behavior. In system installer mode, Sidelo can always use root for privileged tasks such as module flashing or file deletion. In user app mode, it can try installing without user action and adjust the close-session countdown.
 * **Biometric Authentication:** Disable, always require, or follow profile settings when device authentication is available.
 * **Install Requester:** When enabled, profiles expose OriginatingUid/requester customization.
 
 ## Xposed Detection
 
-InstallerX can detect Xposed modules and show related module information. When **Quick Open LSPosed** is enabled, the install result screen can offer a shortcut to open LSPosed after installing a detected module.
+Sidelo can detect Xposed modules and show related module information. When **Quick Open LSPosed** is enabled, the install result screen can offer a shortcut to open LSPosed after installing a detected module.
 
 ## OEM-Specific Information
 
-On supported OPPO / OnePlus devices, InstallerX can show OEM-specific metadata in the install dialog to help explain restrictions or special prompts used by the stock installer.
+On supported OPPO / OnePlus devices, Sidelo can show OEM-specific metadata in the install dialog to help explain restrictions or special prompts used by the stock installer.
 
 ### Preset Installation Sources
 You can preset some frequently used installation sources (app package names). This allows for quick selection when creating a profile for an app or in the installation dialog, simplifying the workflow.
@@ -69,7 +69,7 @@ The blacklist can be used to block the installation of specific applications. Yo
 Shared UID blacklist rules can include exempted packages. If Smart Suggestions are enabled, some blacklist hits can be allowed once for the current install session.
 
 ### Default Installer
-Default installer actions have moved to the home page status card. Tap the default installer status card on the home page to open the **Default Installer** page, where you can lock or clear InstallerX's default installer role. If you use an Xposed module to force installer routing, enable **Xposed Module Enabled** so the home page shows InstallerX as active; this is a manual declaration and does not verify the module.
+Default installer actions have moved to the home page status card. Tap the default installer status card on the home page to open the **Default Installer** page, where you can lock or clear Sidelo's default installer role. If you use an Xposed module to force installer routing, enable **Xposed Module Enabled** so the home page shows Sidelo as active; this is a manual declaration and does not verify the module.
 
 ---
 
@@ -87,7 +87,7 @@ The uninstaller always uses the authorizer from the default profile.
 *   **Biometric Authentication**: Require device authentication before uninstalling.
 
 ### Non-Root Shortcut
-You can manually call InstallerX's uninstaller by entering a target package name. This is useful when the system does not route uninstall intents to InstallerX directly.
+You can manually call Sidelo's uninstaller by entering a target package name. This is useful when the system does not route uninstall intents to Sidelo directly.
 
 ## Network Settings
 
@@ -103,7 +103,7 @@ History records installation, uninstallation, and session confirmation results, 
 
 ## HTTP Safety
 
-When Internet access is enabled, InstallerX can install APKs from shared download links and check for updates. The HTTP security policy in Network settings controls whether cleartext links are allowed:
+When Internet access is enabled, Sidelo can install APKs from shared download links and check for updates. The HTTP security policy in Network settings controls whether cleartext links are allowed:
 
 * **HTTPS only:** safest default.
 * **Local cleartext:** allow cleartext HTTP only for local or localhost use.
@@ -123,4 +123,4 @@ In Network settings, choose a GitHub update channel:
 * **7ED proxy:** use the built-in proxy channel.
 * **Custom GHProxy:** enter your own proxy URL.
 
-If the custom proxy URL is empty, InstallerX falls back to the official channel.
+If the custom proxy URL is empty, Sidelo falls back to the official channel.

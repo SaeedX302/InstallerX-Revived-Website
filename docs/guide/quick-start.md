@@ -1,15 +1,15 @@
 ---
-title: Quick Start Guide - InstallerX Revived
-description: Get started with InstallerX Revived in minutes. Learn basic setup and core features
+title: Quick Start Guide - Sidelo Installer
+description: Get started with Sidelo Installer in minutes. Learn basic setup and core features
 ---
 
 # Getting Started
 
-Welcome to InstallerX Revived! The app is designed to be "out-of-the-box," meaning complex setup is optional. However, understanding the core concepts of **Home**, **Profiles**, and **Settings** will help you unlock its full potential.
+Welcome to Sidelo Installer! The app is designed to be "out-of-the-box," meaning complex setup is optional. However, understanding the core concepts of **Home**, **Profiles**, and **Settings** will help you unlock its full potential.
 
 ## 1. First Run & Permissions
 
-Upon your first installation, you generally do not need to configure complex settings immediately. When you first attempt to install an app, InstallerX will request the necessary permissions:
+Upon your first installation, you generally do not need to configure complex settings immediately. When you first attempt to install an app, Sidelo will request the necessary permissions:
 
 * **Notifications:** Required to show installation progress, results, and foreground service notifications.
 * **All Files Access:** Required to read/delete APK/APKS/XAPK/APKM files from your storage.
@@ -17,28 +17,28 @@ Upon your first installation, you generally do not need to configure complex set
 
 ## 2. Core Concepts: Home, Profiles, and Settings
 
-InstallerX Revived organizes its main features into three tabs:
+Sidelo Installer organizes its main features into three tabs:
 
 * **Home:** Shows the default installer status, authorization/privilege status, profile count, and device information. Default installer actions also open from the Home status card.
 * **Profiles:** Controls how install or uninstall requests are handled (e.g., installation mode, install flags, user selection, authorizer overrides).
 * **Settings:** Controls global app preferences (e.g., UI themes, dialog and notification behavior, blacklist, laboratory).
 
 ### Authorization Method
-By default, the app uses **Shizuku**. The authorization page on Home detects every authorization method available to InstallerX and lets you choose the global authorizer used across the whole app for privileged operations, such as locking the installer, installing apps, flashing modules, deleting files, or changing system-level settings. This page only checks availability; any required permission is requested when the app actually needs it. The features shown in the app can also change based on your selection.
+By default, the app uses **Shizuku**. The authorization page on Home detects every authorization method available to Sidelo and lets you choose the global authorizer used across the whole app for privileged operations, such as locking the installer, installing apps, flashing modules, deleting files, or changing system-level settings. This page only checks availability; any required permission is requested when the app actually needs it. The features shown in the app can also change based on your selection.
 
 Available authorizers include:
 * **Root:** Can perform every privileged operation with the highest permission level, but performance is usually slightly worse because it has to cold-start `app_process`.
 * **Shizuku:** Provides shell or root-level privileges depending on how Shizuku was started. Recommended for most users and usually faster than direct root access.
 * **Dhizuku:** Device owner mode backed by DevicePolicyManager APIs. It can handle some operations such as locking the installer and installing apps, but is limited for other privileged tasks.
-* **None:** Fully limited by the system. When InstallerX runs as the system installer, it can perform silent app installs; as a normal user app, it uses the system install session and the system package manager asks the user to confirm.
+* **None:** Fully limited by the system. When Sidelo runs as the system installer, it can perform silent app installs; as a normal user app, it uses the system install session and the system package manager asks the user to confirm.
 
 ::: tip Profile Override
-The authorizer selected on Home controls how InstallerX itself performs privileged operations. The authorizer inside a profile is used for app installation, follows the Home authorizer by default, and can be overridden per profile (e.g., global is Shizuku, but a specific profile uses Root).
+The authorizer selected on Home controls how Sidelo itself performs privileged operations. The authorizer inside a profile is used for app installation, follows the Home authorizer by default, and can be overridden per profile (e.g., global is Shizuku, but a specific profile uses Root).
 :::
 
 ## 3. Profiles & Scopes (Per-Source Configuration)
 
-The most powerful feature of InstallerX is the ability to apply different installation rules based on the **Source App** (the app requesting the installation).
+The most powerful feature of Sidelo is the ability to apply different installation rules based on the **Source App** (the app requesting the installation).
 
 * **Default Profile:** The first profile in the list. It applies globally to any app that doesn't have a specific rule.
 * **Creating a New Profile:** Click the **+ New** button to create a custom profile.
@@ -58,7 +58,7 @@ You can choose how the installation is presented in the Profile settings:
 * **Notification (Auto):** Same as above, but minimizes interaction without user actions.
 
 ### Android 16 Live Activities
-For devices running **Android 16+**, InstallerX Revived supports the new **Live Activity** notification API for real-time progress updates on the lock screen and status bar.
+For devices running **Android 16+**, Sidelo Installer supports the new **Live Activity** notification API for real-time progress updates on the lock screen and status bar.
 
 **Supported Systems:**
 * ColorOS 16+
@@ -78,7 +78,7 @@ Due to strict restrictions and heavy modifications in Chinese custom ROMs, the b
 
 ::: info Xiaomi / HyperOS Users
 **1. Installer Masquerading:**
-Installing system apps on HyperOS requires the "Installer" itself to be recognized as a system app. By default, InstallerX Revived automatically sets the **Installer Package Name** to `com.android.shell` to ensure compatibility. You do not need to change this unless you are an advanced user.
+Installing system apps on HyperOS requires the "Installer" itself to be recognized as a system app. By default, Sidelo Installer automatically sets the **Installer Package Name** to `com.android.shell` to ensure compatibility. You do not need to change this unless you are an advanced user.
 
 **2. Default installer:** If the lock reverts to the system default, tap the default installer status card and run the manual lock action again. Automatic locking is no longer available.
 :::

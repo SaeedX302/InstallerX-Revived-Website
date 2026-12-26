@@ -1,6 +1,6 @@
 ---
-title: Installation Guide for InstallerX Revived
-description: Step-by-step installation guide for InstallerX Revived Android APK installer
+title: Installation Guide for Sidelo Installer
+description: Step-by-step installation guide for Sidelo Installer Android APK installer
 ---
 
 # Installation
@@ -11,7 +11,7 @@ description: Step-by-step installation guide for InstallerX Revived Android APK 
 26.09 will be the last version to support Android 8.0 and 8.1. Subsequent versions will require Android 9 or later.
 :::
 
-InstallerX Revived is designed for modern Android systems but maintains backward compatibility.
+Sidelo Installer is designed for modern Android systems but maintains backward compatibility.
 
 | Android Version | SDK Level | Support Status | Note |
 | :--- | :--- | :--- | :--- |
@@ -22,7 +22,7 @@ InstallerX Revived is designed for modern Android systems but maintains backward
 
 ## Package and network access
 
-InstallerX is published as a single APK. Network access is controlled in the app settings; see [Recent Updates](./recent-updates.md) for streaming modes and signature limitations.
+Sidelo is published as a single APK. Network access is controlled in the app settings; see [Recent Updates](./recent-updates.md) for streaming modes and signature limitations.
 
 ## Release Channels
 
@@ -34,16 +34,16 @@ Development versions (Alpha/Dev) do not guarantee stability and features may be 
 ### 1. Stable Release
 Builds are manually triggered after a development cycle is complete and tested.
 * **Best for:** Daily use.
-* **Download:** [GitHub Releases](https://github.com/wxxsfxyzm/InstallerX-Revived/releases/latest)
+* **Download:** [GitHub Releases](https://github.com/SaeedX302/Sidelo-Installer/releases/latest)
 
 ### 2. Alpha Release (Main Branch)
 Automatically built and released when features are merged into the `main` branch.
 * **Best for:** Users who want new features early but need relative stability.
 * **Download:**
-    * [GitHub Releases (Pre-release)](https://github.com/wxxsfxyzm/InstallerX-Revived/releases)
+    * [GitHub Releases (Pre-release)](https://github.com/SaeedX302/Sidelo-Installer/releases)
     * [Telegram Channel](https://t.me/installerx_revived) (Synced automatically)
 
 ### 3. Dev Builds (CI/CD)
 Automatically built from the `dev` branch. Contains the absolute latest code.
 * **Best for:** Testing specific bug fixes or bleeding-edge features.
-* **Download:** [GitHub Actions Artifacts](https://github.com/wxxsfxyzm/InstallerX-Revived/actions/workflows/auto-preview-dev.yml)
+* **Download:** [GitHub Actions Artifacts](https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml)

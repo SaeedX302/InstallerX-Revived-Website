@@ -1,6 +1,6 @@
 ---
-title: 安装选项与参数 - InstallerX Revived
-description: 了解 InstallerX Revived 可配置的 Android 安装标志位
+title: 安装选项与参数 - Sidelo Installer
+description: 了解 Sidelo Installer 可配置的 Android 安装标志位
 ---
 
 # 安装选项与参数
@@ -8,7 +8,7 @@ description: 了解 InstallerX Revived 可配置的 Android 安装标志位
 安装选项是传递给 Android PackageInstaller 的高级标志位。它们可以保存在配置文件中，也可以在安装对话框的扩展菜单里临时修改。对应的 AOSP 常量主要定义在 [`PackageManager.java`][aosp-pm]，会通过 `PackageInstaller.SessionParams` 进入系统安装会话。
 
 ::: info
-安装标志位只是向系统发出请求，并不保证一定生效。Android 版本、ROM 策略、授权器，以及 InstallerX 是否为系统包管理器，都会影响最终结果。
+安装标志位只是向系统发出请求，并不保证一定生效。Android 版本、ROM 策略、授权器，以及 Sidelo 是否为系统包管理器，都会影响最终结果。
 :::
 
 ## 常用选项
@@ -18,14 +18,14 @@ description: 了解 InstallerX Revived 可配置的 Android 安装标志位
 * **允许降级安装：** 对应 `INSTALL_ALLOW_DOWNGRADE` / `INSTALL_REQUEST_DOWNGRADE`，允许低版本覆盖高版本。Android 15+ 通常需要 Root 或系统包管理器模式。
 * **授予所有请求权限：** 对应 `INSTALL_GRANT_RUNTIME_PERMISSIONS`，安装后授予应用请求的运行时权限。所有文件访问、无障碍、通知监听等特殊权限不会自动授予。
 * **绕过低目标 SDK 限制：** 对应 `INSTALL_BYPASS_LOW_TARGET_SDK_BLOCK`，在 Android 阻止旧 target SDK 应用安装时允许继续安装。
-* **请求更新所有权：** 对应 `INSTALL_REQUEST_UPDATE_OWNERSHIP`，请求系统将 InstallerX 作为后续更新来源。
+* **请求更新所有权：** 对应 `INSTALL_REQUEST_UPDATE_OWNERSHIP`，请求系统将 Sidelo 作为后续更新来源。
 
 ## 存储与来源标志
 
 * **内置存储：** 对应 `INSTALL_INTERNAL`，强制安装到内部存储。
 * **外置存储：** 对应 `INSTALL_EXTERNAL`，在支持的旧 Android 版本上强制安装到外部存储。
 * **来自 ADB 的安装请求：** 对应 `INSTALL_FROM_ADB`，告诉系统该请求来自 ADB。
-* **禁用验证：** 对应 `INSTALL_DISABLE_VERIFICATION`，在安装过程中禁用软件包验证。它不是 InstallerX 的签名验证。
+* **禁用验证：** 对应 `INSTALL_DISABLE_VERIFICATION`，在安装过程中禁用软件包验证。它不是 Sidelo 的签名验证。
 
 这些选项主要用于测试或特定 ROM 工作流，在现代 Android 上可能被忽略。
 
@@ -46,21 +46,21 @@ description: 了解 InstallerX Revived 可配置的 Android 安装标志位
 
 ## 分包与多 APK 默认选择
 
-* **默认选中所有分包：** 不使用 InstallerX 的最佳分包组合，而是默认勾选全部 split APK。
+* **默认选中所有分包：** 不使用 Sidelo 的最佳分包组合，而是默认勾选全部 split APK。
 * **默认选择所有 APK：** 单次安装会话包含多个 APK 时，默认勾选全部 APK。
 
 对于 APKS、APKM 和 XAPK，默认的最佳选择通常更安全，因为它会根据当前设备匹配语言、屏幕密度、ABI 和功能分包。
 
 ## 签名与兼容性
 
-在启用 Core Patch 或类似系统级 Hook 后，系统可能不再阻止签名不匹配或签名无法验证的安装。这样一来，使用 InstallerX 的应用商店可能会静默替换不同签名的应用，例如把开发版自动更新成正式版。
+在启用 Core Patch 或类似系统级 Hook 后，系统可能不再阻止签名不匹配或签名无法验证的安装。这样一来，使用 Sidelo 的应用商店可能会静默替换不同签名的应用，例如把开发版自动更新成正式版。
 
 每个配置文件提供两项拦截策略：
 
 * **禁止安装签名不匹配的应用：** 拦截与已安装版本签名不同的更新。
 * **禁止安装签名未知的应用：** 拦截无法验证签名的安装。
 
-新配置默认关闭这两项拦截。开启后，检测到对应风险时，InstallerX 会在请求到达系统前阻止安装，并向调用方报告失败。失败界面可能提供仅允许本次安装的建议按钮。升级或还原后，请检查已有配置的设置。
+新配置默认关闭这两项拦截。开启后，检测到对应风险时，Sidelo 会在请求到达系统前阻止安装，并向调用方报告失败。失败界面可能提供仅允许本次安装的建议按钮。升级或还原后，请检查已有配置的设置。
 
 签名分析在 **设置 → 安装器设置 → 签名检查** 中控制。应用签名分析默认开启，拆分包签名分析默认关闭。
 

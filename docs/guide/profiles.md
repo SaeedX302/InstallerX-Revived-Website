@@ -1,11 +1,11 @@
 ---
-title: Profiles & Scopes - InstallerX Revived
-description: Learn how to use Profiles and Scopes in InstallerX Revived for advanced installation control
+title: Profiles & Scopes - Sidelo Installer
+description: Learn how to use Profiles and Scopes in Sidelo Installer for advanced installation control
 ---
 
 # Profiles & Scopes
 
-Profiles decide how InstallerX handles an install request. You can use the global default profile directly, or scope additional profiles to one or more source apps so different installers, file managers, browsers, or app stores get different behavior.
+Profiles decide how Sidelo handles an install request. You can use the global default profile directly, or scope additional profiles to one or more source apps so different installers, file managers, browsers, or app stores get different behavior.
 
 ## Scope
 
@@ -27,7 +27,7 @@ The authorizer is the privilege backend used to install apps and perform privile
 With Smart authorization enabled, unavailable selected authorizers are tried in order from the enabled fallback list; keep at least one candidate enabled.
 
 ::: info System package manager mode
-When InstallerX is installed as a system package manager, many profile options are handled by the system and may not behave like Shizuku or Root mode.
+When Sidelo is installed as a system package manager, many profile options are handled by the system and may not behave like Shizuku or Root mode.
 :::
 
 ## Install Mode
@@ -49,14 +49,14 @@ Profile signature policies are **Block Signature Mismatch** and **Block Unknown 
 * **Install reason:** Tell Android why the package is being installed. The User reason may make launchers create a home-screen icon for new apps.
 * **Package source:** Mark the package as coming from a store, local file, downloaded file, other source, or unspecified source. Android may apply extra restrictions to local or downloaded files.
 * **Install requester:** Optionally override the originating package. The package must already exist on the device.
-* **Installer package:** Use InstallerX itself, the initiating app, or a custom package name as the declared installer.
+* **Installer package:** Use Sidelo itself, the initiating app, or a custom package name as the declared installer.
 * **Target user:** Install for a specific Android user instead of the current user. This is not supported by Dhizuku.
 * **Manual DexOpt:** Trigger dex2oat after installation. Dhizuku is not supported.
 * **Auto delete:** Delete install files after a successful install. ZIP containers can also be deleted when the ZIP deletion option is enabled.
 * **Display details:** Show target/min SDK, package size, and module information. File path and install initiator visibility are controlled under **Settings -> Installer Settings -> Dialog Settings**.
 
 ::: info Xiaomi and HyperOS
-Some system app updates require the declared installer to be a system app. InstallerX adds a HyperOS-friendly default, but advanced users can change it to another valid system package such as a file manager or app store.
+Some system app updates require the declared installer to be a system app. Sidelo adds a HyperOS-friendly default, but advanced users can change it to another valid system package such as a file manager or app store.
 :::
 
 ## Install Options
@@ -67,6 +67,6 @@ Not every flag works on every Android version or ROM. Some options require Root,
 
 ## Split and Batch Packages
 
-InstallerX supports APK, APKS, APKM, XAPK, ZIP archives that contain APKs, and multiple APKs shared at once.
+Sidelo supports APK, APKS, APKM, XAPK, ZIP archives that contain APKs, and multiple APKs shared at once.
 
-By default, InstallerX tries to select the best split set for the device. Enable **Select all splits by default** when you want every split selected first, or **Select all APKs by default during batch install** when multi-APK sessions should start with all APKs checked.
+By default, Sidelo tries to select the best split set for the device. Enable **Select all splits by default** when you want every split selected first, or **Select all APKs by default during batch install** when multi-APK sessions should start with all APKs checked.

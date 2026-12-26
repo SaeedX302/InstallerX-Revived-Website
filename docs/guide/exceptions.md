@@ -1,17 +1,17 @@
 ---
-title: Exceptions & Error Handling - InstallerX Revived
-description: Troubleshoot exceptions and errors in InstallerX Revived installation process
+title: Exceptions & Error Handling - Sidelo Installer
+description: Troubleshoot exceptions and errors in Sidelo Installer installation process
 ---
 
 # Common Exceptions Handling
 
-This page explains common errors shown by InstallerX and the safest next step. If you report a bug, include your device model, Android and ROM version, InstallerX version, authorizer, operation, and logs from logcat or LogFox.
+This page explains common errors shown by Sidelo and the safest next step. If you report a bug, include your device model, Android and ROM version, Sidelo version, authorizer, operation, and logs from logcat or LogFox.
 
 AOSP reference: install failures mostly map to `INSTALL_FAILED_*` constants in [`PackageManager.java`][aosp-pm]; modern `PackageInstaller` session status values are in [`PackageInstaller.java`][aosp-pi]; uninstall failures mostly map to `DELETE_FAILED_*` constants in [`PackageManager.java`][aosp-pm].
 
 ## Resolve and Analysis Errors
 
-* **No Content Provider** or **Permission Denial:** Hide My Applist or a similar privacy module is blocking provider access. Add InstallerX to the whitelist.
+* **No Content Provider** or **Permission Denial:** Hide My Applist or a similar privacy module is blocking provider access. Add Sidelo to the whitelist.
 * **Corrupted archive:** the ZIP, APKS, APKM, or XAPK cannot be read. Re-download the file.
 * **All files unsupported:** none of the selected files contains a supported install target.
 * **Invalid APK** or **No certificates:** the package is broken or incomplete. Download from a trusted source again.
@@ -27,8 +27,8 @@ AOSP reference: install failures mostly map to `INSTALL_FAILED_*` constants in [
 * **CPU ABI incompatible:** maps to `INSTALL_FAILED_CPU_ABI_INCOMPATIBLE` / `INSTALL_FAILED_NO_MATCHING_ABIS`. Download a package that matches your CPU. Some arm64 or x86_64 devices can run translated 32-bit packages only if the ROM provides a runtime translator.
 * **Deprecated SDK version:** maps to `INSTALL_FAILED_DEPRECATED_SDK_VERSION`. Enable Bypass Low Target SDK Block if you trust the app.
 * **User restricted:** maps to `INSTALL_FAILED_USER_RESTRICTED`. Enable USB install or related developer options, then retry.
-* **Missing install permission:** InstallerX internal error. Grant unknown app install permission when using non-privileged mode.
-* **Blacklisted package** or **blocked by profile:** InstallerX internal policy error, not an AOSP failure code. Edit the blacklist or profile. Smart Suggestions can allow a one-time bypass.
+* **Missing install permission:** Sidelo internal error. Grant unknown app install permission when using non-privileged mode.
+* **Blacklisted package** or **blocked by profile:** Sidelo internal policy error, not an AOSP failure code. Edit the blacklist or profile. Smart Suggestions can allow a one-time bypass.
 
 ## OEM-Specific Errors
 
@@ -46,10 +46,10 @@ AOSP reference: install failures mostly map to `INSTALL_FAILED_*` constants in [
 
 ## Authorizer Errors
 
-* **Shizuku not working:** start Shizuku or Sui and grant InstallerX permission.
-* **Dhizuku not working:** update and restart Dhizuku. Dhizuku has limited privileges and cannot perform several advanced InstallerX operations.
+* **Shizuku not working:** start Shizuku or Sui and grant Sidelo permission.
+* **Dhizuku not working:** update and restart Dhizuku. Dhizuku has limited privileges and cannot perform several advanced Sidelo operations.
 * **Root not working:** grant root access in Magisk, KernelSU, APatch, or your root manager.
-* **App process authorizer failed:** the privileged helper failed to start. Retry after restarting InstallerX or the authorizer service.
+* **App process authorizer failed:** the privileged helper failed to start. Retry after restarting Sidelo or the authorizer service.
 
 ## Module, Network, and ZIP Errors
 

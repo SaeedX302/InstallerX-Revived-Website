@@ -1,5 +1,5 @@
 ---
-title: Install Options & Parameters - InstallerX Revived
+title: Install Options & Parameters - Sidelo Installer
 description: Customize installation parameters and options for advanced control over app installation
 ---
 
@@ -8,7 +8,7 @@ description: Customize installation parameters and options for advanced control 
 Install options are advanced flags passed to Android PackageInstaller. They can be saved in a profile or changed temporarily from the install dialog extended menu. The matching AOSP constants are mostly defined in [`PackageManager.java`][aosp-pm] and are applied through `PackageInstaller.SessionParams`.
 
 ::: info
-Install flags are requests to the system, not guarantees. Android version, ROM policy, authorizer, and whether InstallerX is a system package manager all affect the final result.
+Install flags are requests to the system, not guarantees. Android version, ROM policy, authorizer, and whether Sidelo is a system package manager all affect the final result.
 :::
 
 ## Common Options
@@ -25,7 +25,7 @@ Install flags are requests to the system, not guarantees. Android version, ROM p
 * **Internal Storage:** maps to `INSTALL_INTERNAL` and forces installation to internal storage.
 * **External Storage:** maps to `INSTALL_EXTERNAL` and forces installation to external storage where supported. This is only available on older Android versions.
 * **Install request from ADB:** maps to `INSTALL_FROM_ADB` and tells Android the install request came from ADB.
-* **Disable Verification:** maps to `INSTALL_DISABLE_VERIFICATION` and disables package verification during install. This is not InstallerX signature verification.
+* **Disable Verification:** maps to `INSTALL_DISABLE_VERIFICATION` and disables package verification during install. This is not Sidelo signature verification.
 
 These flags are mostly useful for testing or ROM-specific workflows. They may be ignored by modern Android builds.
 
@@ -46,14 +46,14 @@ Only use these when you understand the Android PackageInstaller behavior behind 
 
 ## Split and Multi-APK Defaults
 
-* **Select all splits by default:** select every split APK instead of InstallerX's best-fit split set.
+* **Select all splits by default:** select every split APK instead of Sidelo's best-fit split set.
 * **Select all APKs by default during batch install:** select every APK when a single install session contains multiple APK files.
 
 For APKS, APKM, and XAPK files, the default best-fit behavior is usually safer because it matches language, density, ABI, and feature splits to the current device.
 
 ## Signature and Compatibility
 
-When Core Patch or similar system-level hooks are enabled, Android may no longer block installs with mismatched or unverifiable signatures. That means an app store using InstallerX could silently replace an app with a differently signed build, such as auto-updating a development build to an official release.
+When Core Patch or similar system-level hooks are enabled, Android may no longer block installs with mismatched or unverifiable signatures. That means an app store using Sidelo could silently replace an app with a differently signed build, such as auto-updating a development build to an official release.
 
 Each profile offers two blocking policies:
 

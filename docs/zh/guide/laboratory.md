@@ -1,6 +1,6 @@
 ---
-title: 实验室 - InstallerX Revived
-description: 了解 InstallerX Revived 的实验性功能和风险选项
+title: 实验室 - Sidelo Installer
+description: 了解 Sidelo Installer 的实验性功能和风险选项
 ---
 
 # 实验室
@@ -9,9 +9,9 @@ description: 了解 InstallerX Revived 的实验性功能和风险选项
 
 ## 模块刷写
 
-开启 **启用模块刷写** 后，InstallerX 可以从 ZIP 文件安装支持的 Magisk、KernelSU 或 APatch 模块。
+开启 **启用模块刷写** 后，Sidelo 可以从 ZIP 文件安装支持的 Magisk、KernelSU 或 APatch 模块。
 
-当 ZIP 同时包含应用安装包和模块信息时，InstallerX 会让你选择作为应用安装还是作为模块安装。模块安装是 InstallerX 少数可能使用模块专用命令执行的场景，不完全等同于普通 PackageInstaller 安装。
+当 ZIP 同时包含应用安装包和模块信息时，Sidelo 会让你选择作为应用安装还是作为模块安装。模块安装是 Sidelo 少数可能使用模块专用命令执行的场景，不完全等同于普通 PackageInstaller 安装。
 
 ::: danger
 刷写前请确认模块来源可靠。错误模块可能导致系统组件异常或无法正常开机。
@@ -25,7 +25,7 @@ description: 了解 InstallerX Revived 的实验性功能和风险选项
 * **KernelSU**
 * **APatch**
 
-安装新模块时，InstallerX 可以检测已安装的 Magisk、KernelSU 和 APatch 模块并比较版本。你也可以开启安装开始时显示 InstallerX 字符画。系统安装器模式下是否始终使用 Root 执行特权操作，已经移动到 **设置 -> 安装器设置 -> 授权器参数微调**。
+安装新模块时，Sidelo 可以检测已安装的 Magisk、KernelSU 和 APatch 模块并比较版本。你也可以开启安装开始时显示 Sidelo 字符画。系统安装器模式下是否始终使用 Root 执行特权操作，已经移动到 **设置 -> 安装器设置 -> 授权器参数微调**。
 
 ## HTTP 安全策略
 

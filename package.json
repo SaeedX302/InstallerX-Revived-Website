@@ -14,9 +14,9 @@
     "xapk",
     "package-manager"
   ],
-  "author": "iamr0s & InstallerX Revived Contributors",
+  "author": "TSun Studio",
   "license": "GPL-3.0",
-  "description": "InstallerX Revived documentation",
+  "description": "Sidelo Installer documentation. Based on InstallerX Revived.",
   "devDependencies": {
     "@types/node": "^26.6.2",
     "vitepress": "^1.6.4",

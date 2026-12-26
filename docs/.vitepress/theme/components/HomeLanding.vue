@@ -14,7 +14,7 @@ const copy = computed(() => HOME_COPY[locale.value])
 const homePath = computed(() => (locale.value === 'zh' ? '/zh/' : '/'))
 const introPath = computed(() => (locale.value === 'zh' ? '/zh/guide/intro' : '/guide/intro'))
 const installPath = computed(() => (locale.value === 'zh' ? '/zh/guide/installation' : '/guide/installation'))
-const iconSrc = computed(() => withBase('/ic_launcher.svg'))
+const iconSrc = computed(() => withBase('/favicon.svg'))
 
 const formats = ['APK', 'APKS', 'APKM', 'XAPK', 'ZIP']
 
@@ -30,13 +30,13 @@ function href(path: string) {
         <p class="ix-kicker">{{ copy.kicker }}</p>
         <h1 id="ix-hero-title">{{ copy.title }}</h1>
         <p class="ix-lead">{{ copy.lead }}</p>
-        <p class="ix-quote">{{ copy.quote }}</p>
+        <p v-if="copy.quote" class="ix-quote">{{ copy.quote }}</p>
         <div class="ix-hero-actions">
           <a class="ix-btn ix-btn-primary" :href="href(introPath)">{{ copy.ctaStart }}</a>
           <a class="ix-btn ix-btn-secondary" :href="href(installPath)">{{ copy.ctaDocs }}</a>
           <a
             class="ix-btn ix-btn-ghost"
-            href="https://github.com/wxxsfxyzm/InstallerX-Revived/releases/latest"
+            href="https://github.com/SaeedX302/Sidelo-Installer/releases"
             target="_blank"
             rel="noreferrer"
           >
@@ -44,7 +44,7 @@ function href(path: string) {
           </a>
           <a
             class="ix-btn ix-btn-ghost"
-            href="https://github.com/wxxsfxyzm/InstallerX-Revived"
+            href="https://github.com/SaeedX302/Sidelo-Installer"
             target="_blank"
             rel="noreferrer"
           >
@@ -66,7 +66,7 @@ function href(path: string) {
           </div>
           <div class="ix-device-body">
             <img :src="iconSrc" alt="" width="88" height="88" />
-            <strong>InstallerX Revived</strong>
+            <strong>Sidelo Installer</strong>
             <p>APKS · Shizuku · Material 3</p>
             <div class="ix-device-progress"><i></i></div>
             <div class="ix-device-meta">
@@ -76,7 +76,7 @@ function href(path: string) {
             </div>
           </div>
         </div>
-        <img class="ix-hero-icon" :src="iconSrc" alt="InstallerX Revived" width="96" height="96" />
+        <img class="ix-hero-icon" :src="iconSrc" alt="Sidelo" width="96" height="96" />
       </div>
     </section>
 
@@ -173,7 +173,7 @@ function href(path: string) {
       <div>
         <a class="ix-footer-brand" :href="href(homePath)">
           <img :src="iconSrc" alt="" width="28" height="28" />
-          InstallerX Revived
+          Sidelo
         </a>
         <p>{{ copy.footerNote }}</p>
       </div>

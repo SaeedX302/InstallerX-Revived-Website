@@ -1,6 +1,6 @@
 ---
 title: FAQ - Frequently Asked Questions
-description: Common questions and answers about InstallerX Revived installation and usage
+description: Common questions and answers about Sidelo Installer installation and usage
 ---
 
 # FAQ
@@ -24,20 +24,20 @@ Alpha/CI builds can export logs from **Settings -> About**. Please attach that e
 * Dhizuku has limited permissions compared to Shizuku. It cannot perform advanced operations like bypassing system intent interception or specifying installation sources. We recommend using **Shizuku** if possible.
 
 ## Cannot lock the installer?
-* Some systems strictly restrict 3rd-party installers. You need to use an **Xposed module** to intercept the intent and forward it to InstallerX.
+* Some systems strictly restrict 3rd-party installers. You need to use an **Xposed module** to intercept the intent and forward it to Sidelo.
 * We recommend using it with **[InxLocker](https://github.com/Chimioo/InxLocker)** for the best experience.
 * Other locker modules are no longer recommended.
 
 ## Error: `No Content Provider` or `Permission Denial` during analysis?
 * This happens if you are using **Hide My Applist (HMA)** or similar modules.
-* Please configure the whitelist to allow InstallerX to access the necessary providers.
+* Please configure the whitelist to allow Sidelo to access the necessary providers.
 
 ## HyperOS/Vivo error: "Installation requires a valid installer declaration"?
 * This is a system security restriction. You need to declare the installer package name in the settings.
     * **HyperOS:** Recommend `com.android.fileexplorer` or `com.android.vending`.
     * **Vivo:** Recommend the Vivo App Store package name.
 * **Shizuku/Root** works fine; **Dhizuku** does not support this.
-* On HyperOS, InstallerX automatically adds a config for `com.android.shell` on startup. You can change this in Settings.
+* On HyperOS, Sidelo automatically adds a config for `com.android.shell` on startup. You can change this in Settings.
 * If **Smart Suggestions** is enabled, you can click the suggested option to bypass this restriction upon failure.
 
 ## HyperOS: Installer lock reverts to default automatically?
@@ -46,17 +46,17 @@ Alpha/CI builds can export logs from **Settings -> About**. Please attach that e
 * HyperOS intercepts USB installation requests (ADB/Shizuku) via a dialog. If you click "Deny" when installing a new app, the system might revoke the installer preference and force it back to default. If this happens, please re-lock it.
 
 ## Notification progress bar gets stuck?
-* Some customized systems manage background processes very aggressively. Please set the **Background Battery Usage** for InstallerX to **"No restrictions"** (Unrestricted).
+* Some customized systems manage background processes very aggressively. Please set the **Background Battery Usage** for Sidelo to **"No restrictions"** (Unrestricted).
 * The app is optimized for background management. It will automatically clean up background services and exit **1 second** after the installation task is complete (user clicks finish or clears notification). Enabling "No restrictions" will **not** cause extra battery drain.
 
 ## Issues on Oppo / Vivo / Lenovo / etc.?
-* We do not have devices from these brands for testing. Please visit [Discussions](https://github.com/wxxsfxyzm/InstallerX-Revived/discussions) or our [Telegram Channel](https://t.me/installerx_revived) for help.
+* We do not have devices from these brands for testing. Please visit [Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) or our [Telegram Channel](https://t.me/installerx_revived) for help.
     * **Oppo/Vivo:** You likely need a locker module to replace the system installer.
     * **Honor:** When using Shizuku, disable **"Monitor ADB Installation"** in Developer Options, otherwise installation will hang.
 
 ## How to install Magisk/KernelSU modules?
 1. Go to **Settings -> Laboratory** and enable **"Enable Module Flashing"**.
-2. Open the ZIP file using InstallerX (via file manager "Open with" or "Share to").
+2. Open the ZIP file using Sidelo (via file manager "Open with" or "Share to").
 
 ## How to replace the System Package Manager?
 This is a high-risk operation. The full guide lives in **[System Integration: System Package Manager Mode](/guide/system-integration#system-package-manager-mode)**.

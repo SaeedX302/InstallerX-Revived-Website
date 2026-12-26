@@ -4,8 +4,8 @@ html {
 
 body {
   background:
-    radial-gradient(1200px 480px at 10% -10%, rgba(203, 238, 165, 0.28), transparent 55%),
-    radial-gradient(900px 420px at 100% 0%, rgba(74, 103, 45, 0.08), transparent 50%),
+    radial-gradient(1200px 480px at 10% -10%, rgba(17, 17, 17, 0.05), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(17, 17, 17, 0.04), transparent 50%),
     var(--vp-c-bg);
   color: var(--vp-c-text-1);
   font-feature-settings: "ss01" on, "cv11" on;
@@ -13,8 +13,8 @@ body {
 
 .dark body {
   background:
-    radial-gradient(1100px 460px at 8% -12%, rgba(203, 238, 165, 0.1), transparent 52%),
-    radial-gradient(800px 380px at 100% 0%, rgba(74, 103, 45, 0.16), transparent 48%),
+    radial-gradient(1100px 460px at 8% -12%, rgba(255, 255, 255, 0.05), transparent 52%),
+    radial-gradient(800px 380px at 100% 0%, rgba(255, 255, 255, 0.03), transparent 48%),
     var(--vp-c-bg);
 }
 
@@ -42,7 +42,14 @@ body {
 .VPNavBarTitle .logo {
   width: 28px;
   height: 28px;
-  border-radius: 9px;
+  border-radius: 8px;
+}
+
+.dark .VPNavBarTitle .logo,
+.dark .ix-hero-icon,
+.dark .ix-device-body img,
+.dark .ix-footer-brand img {
+  filter: invert(1);
 }
 
 .VPNavBarMenuLink,

@@ -1,16 +1,16 @@
 ---
 layout: home
-title: InstallerX Revived - Modern Android Package Installer
-description: Universal APK installer with advanced features, Material 3 design, and Shizuku support
+title: Sidelo Installer
+description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived."
 
 head:
   - - meta
     - name: keywords
-      content: "InstallerX, Android installer, APK installer, XAPK, APKS, package manager"
+      content: "Sidelo, Sidelo Installer, Android installer, APK installer, XAPK, APKS, package manager"
   - - meta
     - property: og:title
-      content: "InstallerX Revived - Modern Android Package Installer"
+      content: "Sidelo Installer"
   - - meta
     - property: og:description
-      content: "Universal Android APK installer supporting APK, APKS, APKM, XAPK formats"
+      content: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived."
 ---
