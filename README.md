@@ -2,8 +2,10 @@
 
 This repository contains the documentation website for **Sidelo Installer**, built with [VitePress](https://vitepress.dev/).
 
-Sidelo by TSun Studio. Based on InstallerX Revived.
+Sidelo by TSun Studio.
 
+- Documentation site: https://saeedx302.github.io/Sidelo-Installer-Website/
+- Website repository: https://github.com/SaeedX302/Sidelo-Installer-Website
 - Main project repository: https://github.com/SaeedX302/Sidelo-Installer
 - Releases: https://github.com/SaeedX302/Sidelo-Installer/releases
 

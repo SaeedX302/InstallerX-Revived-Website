@@ -13,39 +13,39 @@ export default defineConfig({
     ['meta', { name: 'author', content: 'TSun Studio' }],
     ['meta', { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:url', content: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/' }],
+    ['meta', { property: 'og:url', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
     ['meta', { property: 'og:title', content: 'Sidelo Installer' }],
-    ['meta', { property: 'og:description', content: 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived.' }],
-    ['meta', { property: 'og:image', content: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/sidelo-logo.png' }],
+    ['meta', { property: 'og:description', content: 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.' }],
+    ['meta', { property: 'og:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
     ['meta', { property: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { property: 'twitter:url', content: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/' }],
+    ['meta', { property: 'twitter:url', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
     ['meta', { property: 'twitter:title', content: 'Sidelo Installer' }],
     ['meta', { property: 'twitter:description', content: 'Install. Manage. Control.' }],
-    ['meta', { property: 'twitter:image', content: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/sidelo-logo.png' }],
+    ['meta', { property: 'twitter:image', content: 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png' }],
 
     // Canonical URL
-    ['link', { rel: 'canonical', href: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/' }],
+    ['link', { rel: 'canonical', href: 'https://saeedx302.github.io/Sidelo-Installer-Website/' }],
 
     // Preconnect to external resources
     ['link', { rel: 'preconnect', href: 'https://github.com' }],
     ['link', { rel: 'dns-prefetch', href: 'https://github.com' }],
 
     // Icon
-    ['link', { rel: 'icon', href: '/InstallerX-Revived-Website/favicon.svg', type: 'image/svg+xml' }],
-    ['link', { rel: 'icon', href: '/InstallerX-Revived-Website/favicon.png', type: 'image/png' }],
-    ['link', { rel: 'shortcut icon', href: '/InstallerX-Revived-Website/favicon.png' }],
-    ['link', { rel: 'apple-touch-icon', href: '/InstallerX-Revived-Website/apple-touch-icon.png' }],
+    ['link', { rel: 'icon', href: '/Sidelo-Installer-Website/favicon.svg', type: 'image/svg+xml' }],
+    ['link', { rel: 'icon', href: '/Sidelo-Installer-Website/favicon.png', type: 'image/png' }],
+    ['link', { rel: 'shortcut icon', href: '/Sidelo-Installer-Website/favicon.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/Sidelo-Installer-Website/apple-touch-icon.png' }],
 
     // JSON-LD Structured Data
     ['script', { type: 'application/ld+json' }, JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
       'name': 'Sidelo Installer',
-      'description': 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived.',
+      'description': 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.',
       'applicationCategory': 'UtilitiesApplication',
       'operatingSystem': 'Android',
-      'url': 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/',
-      'image': 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/sidelo-logo.png',
+      'url': 'https://saeedx302.github.io/Sidelo-Installer-Website/',
+      'image': 'https://saeedx302.github.io/Sidelo-Installer-Website/sidelo-logo.png',
       'author': {
         '@type': 'Organization',
         'name': 'TSun Studio'
@@ -53,14 +53,14 @@ export default defineConfig({
     })],
 
     // Sitemap and RSS feed links
-    ['link', { rel: 'sitemap', href: '/InstallerX-Revived-Website/sitemap.xml' }]
+    ['link', { rel: 'sitemap', href: '/Sidelo-Installer-Website/sitemap.xml' }]
   ],
-  base: '/InstallerX-Revived-Website/',
+  base: '/Sidelo-Installer-Website/',
   title: "Sidelo",
-  description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived.",
+  description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.",
 
   sitemap: {
-    hostname: 'https://wxxsfxyzm.github.io/InstallerX-Revived-Website/',
+    hostname: 'https://saeedx302.github.io/Sidelo-Installer-Website/',
     lastmodDateOnly: false
   },
 
@@ -75,8 +75,7 @@ export default defineConfig({
     logo: '/favicon.svg',
     siteTitle: 'Sidelo',
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/SaeedX302/Sidelo-Installer' },
-      { icon: 'telegram', link: 'https://t.me/installerx_revived' }
+      { icon: 'github', link: 'https://github.com/SaeedX302/Sidelo-Installer' }
     ],
 
     search: {
@@ -160,7 +159,7 @@ export default defineConfig({
         // 英文页脚
         footer: {
           message: 'Released under the GPL-3.0 License.',
-          copyright: 'Sidelo by TSun Studio. Based on InstallerX Revived.'
+          copyright: 'Sidelo by TSun Studio.'
         },
 
         // 英文界面文字
@@ -169,7 +168,7 @@ export default defineConfig({
           next: 'Next Page'
         },
         editLink: {
-          pattern: 'https://github.com/SaeedX302/InstallerX-Revived-Website/edit/main/docs/:path',
+          pattern: 'https://github.com/SaeedX302/Sidelo-Installer-Website/edit/main/docs/:path',
           text: 'Edit this page on GitHub'
         }
       }
@@ -183,7 +182,7 @@ export default defineConfig({
 
       // 中文特定的 SEO 信息
       title: "Sidelo",
-      description: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。基于 InstallerX Revived。",
+      description: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。",
 
       themeConfig: {
         // 中文导航栏
@@ -234,7 +233,7 @@ export default defineConfig({
         // 中文页脚
         footer: {
           message: '基于 GPL-3.0 协议发布',
-          copyright: 'Sidelo by TSun Studio。基于 InstallerX Revived。'
+          copyright: 'Sidelo by TSun Studio。'
         },
 
         // 中文界面文字本地化
@@ -253,7 +252,7 @@ export default defineConfig({
         darkModeSwitchLabel: '主题',
 
         editLink: {
-          pattern: 'https://github.com/SaeedX302/InstallerX-Revived-Website/edit/main/docs/:path',
+          pattern: 'https://github.com/SaeedX302/Sidelo-Installer-Website/edit/main/docs/:path',
           text: '在 GitHub 上编辑此页'
         }
       }

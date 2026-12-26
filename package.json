@@ -16,7 +16,7 @@
   ],
   "author": "TSun Studio",
   "license": "GPL-3.0",
-  "description": "Sidelo Installer documentation. Based on InstallerX Revived.",
+  "description": "Sidelo Installer documentation.",
   "devDependencies": {
     "@types/node": "^26.6.2",
     "vitepress": "^1.6.4",

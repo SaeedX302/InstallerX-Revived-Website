@@ -49,7 +49,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
   en: {
     kicker: 'Sidelo by TSun Studio',
     title: 'Install. Manage. Control.',
-    lead: 'Sidelo Installer is a modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived.',
+    lead: 'Sidelo Installer is a modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.',
     quote: '',
     ctaStart: 'Get started',
     ctaDocs: 'Read the docs',
@@ -197,18 +197,17 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { title: 'Profiles & scopes', body: 'Per-source rules, authorizers, flags, and batch installs.', href: '/guide/profiles' },
       { title: 'System integration', body: 'Default installer locking, InxLocker, and system package manager mode.', href: '/guide/system-integration' }
     ],
-    footerNote: 'Sidelo by TSun Studio. Based on InstallerX Revived. Released under the GPL-3.0 License.',
+    footerNote: 'Sidelo by TSun Studio. Released under the GPL-3.0 License.',
     footerLinks: [
       { label: 'Guide', href: '/guide/intro' },
       { label: 'FAQ', href: '/guide/faq' },
-      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true },
-      { label: 'Telegram', href: 'https://t.me/installerx_revived', external: true }
+      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true }
     ]
   },
   zh: {
     kicker: 'Sidelo by TSun Studio',
     title: 'Install. Manage. Control.',
-    lead: 'Sidelo Installer 是一款现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。基于 InstallerX Revived。',
+    lead: 'Sidelo Installer 是一款现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。',
     quote: '',
     ctaStart: '开始了解',
     ctaDocs: '阅读文档',
@@ -356,12 +355,11 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { title: '用户配置文件', body: '按来源规则、授权器、安装标记与批量安装。', href: '/zh/guide/profiles' },
       { title: '系统集成', body: '默认安装器锁定、InxLocker 与系统包管理器模式。', href: '/zh/guide/system-integration' }
     ],
-    footerNote: 'Sidelo by TSun Studio。基于 InstallerX Revived。遵循 GPL-3.0 协议发布。',
+    footerNote: 'Sidelo by TSun Studio。遵循 GPL-3.0 协议发布。',
     footerLinks: [
       { label: '指南', href: '/zh/guide/intro' },
       { label: '常见问题', href: '/zh/guide/faq' },
-      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true },
-      { label: 'Telegram', href: 'https://t.me/installerx_revived', external: true }
+      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true }
     ]
   }
 }

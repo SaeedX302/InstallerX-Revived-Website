@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Sidelo Installer
-description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived."
+description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files."
 
 head:
   - - meta
@@ -12,5 +12,5 @@ head:
       content: "Sidelo Installer"
   - - meta
     - property: og:description
-      content: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files. Based on InstallerX Revived."
+      content: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files."
 ---

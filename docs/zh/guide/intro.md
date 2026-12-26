@@ -5,7 +5,7 @@ description: 了解 Sidelo Installer - 现代化的 Android 应用安装器，�
 
 # 什么是 Sidelo Installer?
 
-Sidelo Installer 是一款现代、功能丰富的 Android 软件包安装器。它基于 InstallerX Revived，旨在取代定制 Android ROM 中通常功能简陋的默认安装器。
+Sidelo Installer 是一款现代、功能丰富的 Android 软件包安装器。它旨在取代定制 Android ROM 中通常功能简陋的默认安装器。
 
 它利用原生 Android API 提供流畅的安装体验，同时为高级用户提供 Root 安装、批量处理和广泛格式支持等高级功能。
 
@@ -42,5 +42,4 @@ Sidelo Installer 优先考虑稳定性和安全性。它避免在标准操作中
 
 ## 讨论与社区
 
-* **Telegram:** [@installerx_revived](https://t.me/installerx_revived)
 * **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions)
