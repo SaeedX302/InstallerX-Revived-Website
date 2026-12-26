@@ -18,13 +18,13 @@ Alpha/CI 版本可在 **设置 -> 关于** 中导出日志。反馈时请带上�
 * Dhizuku 的权限不够大，很多操作无法完成（例如绕过系统 intent 拦截、指定安装来源等）。有条件建议使用 **Shizuku**。
 
 ## 没法锁定安装器怎么办？
-* 部分系统严格限制第三方安装器，需要使用 **Xposed 模块**拦截 intent 并转发给 InstallerX。
+* 部分系统严格限制第三方安装器，需要使用 **Xposed 模块**拦截 intent 并转发给 Sidelo。
 * 推荐搭配 **[InxLocker](https://github.com/Chimioo/InxLocker)** 使用以获得最佳体验。
 * 不再推荐使用其他锁定器模块。
 
 ## 分析阶段报错 `No Content Provider` 或 `Permission Denial`？
 * 这通常是因为你启用了 **隐藏应用列表 (HMA)** 或类似模块。
-* 请配置白名单，允许 InstallerX 访问必要的 Content Provider。
+* 请配置白名单，允许 Sidelo 访问必要的 Content Provider。
 
 ## HyperOS/Vivo 提示 `安装系统app需要申明有效安装者`？
 * 这是系统安全限制，需要在配置中声明安装者为系统 App。
@@ -40,17 +40,17 @@ Alpha/CI 版本可在 **设置 -> 关于** 中导出日志。反馈时请带上�
 * HyperOS 会以对话框形式拦截 USB 安装请求 (ADB/Shizuku)。若用户在全新安装一款应用时点击“拒绝”，系统可能会撤销其安装器设定并强行改回默认安装器。若出现这种情况请重新锁定。
 
 ## 使用通知安装时，进度条卡住怎么办？
-* 一些定制系统对应用后台管控非常严格。如果遇到这种情况，请将 InstallerX 的**后台电量策略**设置为 **“无限制”**。
+* 一些定制系统对应用后台管控非常严格。如果遇到这种情况，请将 Sidelo 的**后台电量策略**设置为 **“无限制”**。
 * 应用已经对后台管理做了优化，在完成安装任务（用户点击完成或清理通知）后延时 **1秒** 自动清理所有后台服务并退出。因此可以放心启用无限制后台，不会造成额外耗电。
 
 ## Oppo / Vivo / 联想等系统无法使用？
-* 手头没有这些品牌的手机以供测试。遇到问题可以前往 [Discussions](https://github.com/wxxsfxyzm/InstallerX-Revived/discussions) 或我们的 [Telegram 频道](https://t.me/installerx_revived) 进行讨论。
+* 手头没有这些品牌的手机以供测试。遇到问题可以前往 [Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) 或我们的 [Telegram 频道](https://t.me/installerx_revived) 进行讨论。
     * **Oppo/Vivo:** 通常需要配合锁定器模块来替换系统安装器。
     * **荣耀 (Honor):** 使用 Shizuku 安装时，需要关闭开发者选项中的 **“监控 ADB 安装应用”**，否则安装会卡住。
 
 ## 如何安装 Magisk / KernelSU 模块？
 1. 前往 **设置 -> 实验室**，开启 **“启用模块刷写”** 选项。
-2. 使用 InstallerX 打开 ZIP 压缩包（通过文件管理器“打开方式”或“分享”）。
+2. 使用 Sidelo 打开 ZIP 压缩包（通过文件管理器“打开方式”或“分享”）。
 
 ## 如何替换系统包管理器？
 这是高风险操作，完整说明统一放在 **[系统集成：系统包管理器模式](/zh/guide/system-integration#系统包管理器模式)**。

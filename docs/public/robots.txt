@@ -1,4 +1,4 @@
-# robots.txt for InstallerX Revived Documentation
+# robots.txt for Sidelo Installer Documentation
 # Allow search engines to crawl the entire site
 
 User-agent: *

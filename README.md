@@ -1,14 +1,16 @@
-# InstallerX Revived Website
+# Sidelo Website
 
-This repository contains the official documentation website for **InstallerX Revived**, built with [VitePress](https://vitepress.dev/).
+This repository contains the documentation website for **Sidelo Installer**, built with [VitePress](https://vitepress.dev/).
 
-- Documentation site: https://wxxsfxyzm.github.io/InstallerX-Revived-Website/
-- Main project repository: https://github.com/wxxsfxyzm/InstallerX-Revived
+Sidelo by TSun Studio. Based on InstallerX Revived.
+
+- Main project repository: https://github.com/SaeedX302/Sidelo-Installer
+- Releases: https://github.com/SaeedX302/Sidelo-Installer/releases
 
 ## About
 
-This repository is dedicated to the documentation website only.  
-The main application source code is maintained in the primary InstallerX Revived repository.
+This repository is dedicated to the documentation website only.
+The main application source code is maintained in the Sidelo Installer repository.
 
 The site includes:
 

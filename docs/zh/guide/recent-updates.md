@@ -1,11 +1,11 @@
 ---
-title: 近期更新 - InstallerX Revived
-description: InstallerX Revived 从 26.05 到 26.09 的主要改进
+title: 近期更新 - Sidelo Installer
+description: Sidelo Installer 从 26.05 到 26.09 的主要改进
 ---
 
 # 近期更新
 
-了解 InstallerX Revived 从 26.05 到 26.09 的主要改进。各项功能的详细使用方法请参阅对应指南。
+了解 Sidelo Installer 从 26.05 到 26.09 的主要改进。各项功能的详细使用方法请参阅对应指南。
 
 ::: tip 简化安装
 联网版和离线版现已合并为一个 APK。
@@ -18,6 +18,6 @@ description: InstallerX Revived 从 26.05 到 26.09 的主要改进
 - **配置与授权：** 支持未知作用域（针对 OPPO/vivo 的某些系统行为设计）、智能授权后备顺序，以及需要谨慎启用的会话安装自动批准。
 - **设置与记录：** 你可以随时开启或关闭操作记录，关闭时选择保留或删除已有记录，也可以单独控制记录指示器。开启后最多保留最近 100 条记录。你还可以备份和还原配置文件、作用域、应用设置及历史记录。还原会在校验备份后替换当前设置。
 - **系统集成：** 由于修复安装器锁定实现，自动锁定安装器功能已移除。
-- **已安装模块检测：** InstallerX 可以检测已安装的 Magisk、KernelSU 和 APatch 模块，并在安装新模块时比较版本。
+- **已安装模块检测：** Sidelo 可以检测已安装的 Magisk、KernelSU 和 APatch 模块，并在安装新模块时比较版本。
 
 参阅[安装指南](./installation.md)、[应用设置](./app-settings.md)、[用户配置文件](./profiles.md)、[实验室](./laboratory.md)和[系统集成](./system-integration.md)。

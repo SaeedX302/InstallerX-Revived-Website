@@ -1,6 +1,6 @@
 ---
-title: Laboratory - Experimental Features in InstallerX Revived
-description: Explore experimental features and advanced options in InstallerX Laboratory
+title: Laboratory - Experimental Features in Sidelo Installer
+description: Explore experimental features and advanced options in Sidelo Laboratory
 ---
 
 # Laboratory
@@ -9,9 +9,9 @@ Laboratory only contains options that are still experimental or high risk in the
 
 ## Module Flashing
 
-Enable **Module Flashing** to let InstallerX install supported Magisk, KernelSU, or APatch modules from ZIP files.
+Enable **Module Flashing** to let Sidelo install supported Magisk, KernelSU, or APatch modules from ZIP files.
 
-After enabling it, InstallerX can open a ZIP as either an app container or a module when both are detected. Module installation is the main area where InstallerX may use module-specific command execution instead of pure PackageInstaller APIs.
+After enabling it, Sidelo can open a ZIP as either an app container or a module when both are detected. Module installation is the main area where Sidelo may use module-specific command execution instead of pure PackageInstaller APIs.
 
 ::: danger
 Always verify the module before flashing. A bad module can bootloop or break system components.
@@ -25,9 +25,9 @@ When module flashing is enabled, select the root implementation that matches you
 * **KernelSU**
 * **APatch**
 
-InstallerX can detect installed Magisk, KernelSU, and APatch modules and compare versions when installing a new module.
+Sidelo can detect installed Magisk, KernelSU, and APatch modules and compare versions when installing a new module.
 
-InstallerX can also show an InstallerX ASCII art banner when module installation starts. The option to always use root for privileged tasks while running as a system installer has moved to **Settings -> Installer Settings -> Authorizer Tweaks**.
+Sidelo can also show a Sidelo ASCII art banner when module installation starts. The option to always use root for privileged tasks while running as a system installer has moved to **Settings -> Installer Settings -> Authorizer Tweaks**.
 
 ## HTTP Safety
 
