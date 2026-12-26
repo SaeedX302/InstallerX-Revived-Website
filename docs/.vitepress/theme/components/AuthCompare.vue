@@ -56,15 +56,18 @@ function onKeydown(event: KeyboardEvent, index: number) {
     </div>
 
     <div
-      v-if="active"
-      :id="`auth-panel-${active.id}`"
+      v-for="mode in copy.authModes"
+      :id="`auth-panel-${mode.id}`"
+      :key="mode.id"
       class="ix-auth-panel"
       role="tabpanel"
-      :aria-labelledby="`auth-tab-${active.id}`"
+      :aria-labelledby="`auth-tab-${mode.id}`"
+      :hidden="mode.id !== activeId"
+      :tabindex="mode.id === activeId ? 0 : -1"
     >
-      <p class="ix-auth-summary">{{ active.summary }}</p>
+      <p class="ix-auth-summary">{{ mode.summary }}</p>
       <ul class="ix-auth-points">
-        <li v-for="point in active.points" :key="point">{{ point }}</li>
+        <li v-for="point in mode.points" :key="point">{{ point }}</li>
       </ul>
     </div>
   </div>
