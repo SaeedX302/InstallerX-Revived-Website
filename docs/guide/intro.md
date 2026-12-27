@@ -42,4 +42,4 @@ See [Getting Started](/guide/quick-start).
 
 ## Discussion
 
-* **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions)
+* **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/saeed-io/Sidelo-Installer/discussions)
