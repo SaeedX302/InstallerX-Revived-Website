@@ -42,4 +42,4 @@ Sidelo Installer 优先考虑稳定性和安全性。它避免在标准操作中
 
 ## 讨论与社区
 
-* **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions)
+* **GitHub Discussions:** [Sidelo Installer Discussions](https://github.com/Saeed-io/Sidelo-Installer/discussions)

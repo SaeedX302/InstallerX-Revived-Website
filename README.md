@@ -5,9 +5,9 @@ This repository contains the documentation website for **Sidelo Installer**, bui
 Sidelo by TSun Studio.
 
 - Documentation site: https://sidelo.tsunstudio.cv/
-- Website repository: https://github.com/SaeedX302/Sidelo-Installer-Website
-- Main project repository: https://github.com/SaeedX302/Sidelo-Installer
-- Releases: https://github.com/SaeedX302/Sidelo-Installer/releases
+- Website repository: https://github.com/Saeed-io/Sidelo-Installer-Website
+- Main project repository: https://github.com/Saeed-io/Sidelo-Installer
+- Releases: https://github.com/Saeed-io/Sidelo-Installer/releases
 
 ## About
 

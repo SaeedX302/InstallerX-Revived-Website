@@ -36,7 +36,7 @@ function href(path: string) {
           <a class="ix-btn ix-btn-secondary" :href="href(installPath)">{{ copy.ctaDocs }}</a>
           <a
             class="ix-btn ix-btn-ghost"
-            href="https://github.com/SaeedX302/Sidelo-Installer/releases"
+            href="https://github.com/Saeed-io/Sidelo-Installer/releases"
             target="_blank"
             rel="noreferrer"
           >
@@ -44,7 +44,7 @@ function href(path: string) {
           </a>
           <a
             class="ix-btn ix-btn-ghost"
-            href="https://github.com/SaeedX302/Sidelo-Installer"
+            href="https://github.com/Saeed-io/Sidelo-Installer"
             target="_blank"
             rel="noreferrer"
           >

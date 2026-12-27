@@ -201,7 +201,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
     footerLinks: [
       { label: 'Guide', href: '/guide/intro' },
       { label: 'FAQ', href: '/guide/faq' },
-      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true }
+      { label: 'GitHub', href: 'https://github.com/Saeed-io/Sidelo-Installer', external: true }
     ]
   },
   zh: {
@@ -359,7 +359,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
     footerLinks: [
       { label: '指南', href: '/zh/guide/intro' },
       { label: '常见问题', href: '/zh/guide/faq' },
-      { label: 'GitHub', href: 'https://github.com/SaeedX302/Sidelo-Installer', external: true }
+      { label: 'GitHub', href: 'https://github.com/Saeed-io/Sidelo-Installer', external: true }
     ]
   }
 }
