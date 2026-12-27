@@ -44,7 +44,7 @@ Alpha/CI 版本可在 **设置 -> 关于** 中导出日志。反馈时请带上�
 * 应用已经对后台管理做了优化，在完成安装任务（用户点击完成或清理通知）后延时 **1秒** 自动清理所有后台服务并退出。因此可以放心启用无限制后台，不会造成额外耗电。
 
 ## Oppo / Vivo / 联想等系统无法使用？
-* 手头没有这些品牌的手机以供测试。遇到问题可以前往 [Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) 进行讨论。
+* 手头没有这些品牌的手机以供测试。遇到问题可以前往 [Discussions](https://github.com/saeed-io/Sidelo-Installer/discussions) 进行讨论。
     * **Oppo/Vivo:** 通常需要配合锁定器模块来替换系统安装器。
     * **荣耀 (Honor):** 使用 Shizuku 安装时，需要关闭开发者选项中的 **“监控 ADB 安装应用”**，否则安装会卡住。
 

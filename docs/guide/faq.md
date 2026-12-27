@@ -50,7 +50,7 @@ Alpha/CI builds can export logs from **Settings -> About**. Please attach that e
 * The app is optimized for background management. It will automatically clean up background services and exit **1 second** after the installation task is complete (user clicks finish or clears notification). Enabling "No restrictions" will **not** cause extra battery drain.
 
 ## Issues on Oppo / Vivo / Lenovo / etc.?
-* We do not have devices from these brands for testing. Please visit [Discussions](https://github.com/SaeedX302/Sidelo-Installer/discussions) for help.
+* We do not have devices from these brands for testing. Please visit [Discussions](https://github.com/saeed-io/Sidelo-Installer/discussions) for help.
     * **Oppo/Vivo:** You likely need a locker module to replace the system installer.
     * **Honor:** When using Shizuku, disable **"Monitor ADB Installation"** in Developer Options, otherwise installation will hang.
 

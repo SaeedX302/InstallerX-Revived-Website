@@ -34,15 +34,15 @@ Development versions (Alpha/Dev) do not guarantee stability and features may be 
 ### 1. Stable Release
 Builds are manually triggered after a development cycle is complete and tested.
 * **Best for:** Daily use.
-* **Download:** [GitHub Releases](https://github.com/SaeedX302/Sidelo-Installer/releases/latest)
+* **Download:** [GitHub Releases](https://github.com/saeed-io/Sidelo-Installer/releases/latest)
 
 ### 2. Alpha Release (Main Branch)
 Automatically built and released when features are merged into the `main` branch.
 * **Best for:** Users who want new features early but need relative stability.
 * **Download:**
-    * [GitHub Releases (Pre-release)](https://github.com/SaeedX302/Sidelo-Installer/releases)
+    * [GitHub Releases (Pre-release)](https://github.com/saeed-io/Sidelo-Installer/releases)
 
 ### 3. Dev Builds (CI/CD)
 Automatically built from the `dev` branch. Contains the absolute latest code.
 * **Best for:** Testing specific bug fixes or bleeding-edge features.
-* **Download:** [GitHub Actions Artifacts](https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml)
+* **Download:** [GitHub Actions Artifacts](https://github.com/saeed-io/Sidelo-Installer/actions/workflows/auto-preview-dev.yml)
