@@ -90,7 +90,7 @@ export default defineConfig({
     logo: '/favicon.svg',
     siteTitle: 'Sidelo',
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/SaeedX302/Sidelo-Installer' }
+      { icon: 'github', link: 'https://github.com/saeed-io/Sidelo-Installer' }
     ],
 
     search: {
@@ -130,7 +130,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/' },
           { text: 'Guide', link: '/guide/intro' },
-          { text: 'Download', link: 'https://github.com/SaeedX302/Sidelo-Installer/releases' }
+          { text: 'Download', link: 'https://github.com/saeed-io/Sidelo-Installer/releases' }
         ],
 
         // 英文侧边栏
@@ -183,7 +183,7 @@ export default defineConfig({
           next: 'Next Page'
         },
         editLink: {
-          pattern: 'https://github.com/SaeedX302/Sidelo-Installer-Website/edit/main/docs/:path',
+          pattern: 'https://github.com/saeed-io/Sidelo-Installer-Website/edit/main/docs/:path',
           text: 'Edit this page on GitHub'
         }
       }
@@ -204,7 +204,7 @@ export default defineConfig({
         nav: [
           { text: '首页', link: '/zh/' },
           { text: '指南', link: '/zh/guide/intro' },
-          { text: '下载', link: 'https://github.com/SaeedX302/Sidelo-Installer/releases' }
+          { text: '下载', link: 'https://github.com/saeed-io/Sidelo-Installer/releases' }
         ],
 
         // 中文侧边栏 (链接路径都要加 /zh/ 前缀)
@@ -267,7 +267,7 @@ export default defineConfig({
         darkModeSwitchLabel: '主题',
 
         editLink: {
-          pattern: 'https://github.com/SaeedX302/Sidelo-Installer-Website/edit/main/docs/:path',
+          pattern: 'https://github.com/saeed-io/Sidelo-Installer-Website/edit/main/docs/:path',
           text: '在 GitHub 上编辑此页'
         }
       }

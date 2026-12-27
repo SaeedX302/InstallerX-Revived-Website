@@ -29,15 +29,15 @@ Sidelo 现以单一 APK 发布。网络访问由应用设置控制；流式模�
 ### 1. 稳定版 (Stable Release)
 在一个开发周期结束并经过测试后手动触发构建。
 * **适用人群：** 日常使用。
-* **下载地址：** [GitHub Releases](https://github.com/SaeedX302/Sidelo-Installer/releases/latest)
+* **下载地址：** [GitHub Releases](https://github.com/saeed-io/Sidelo-Installer/releases/latest)
 
 ### 2. Alpha 测试版 (Main 分支)
 当功能合并到 `main` 分支时自动构建并发布。
 * **适用人群：** 想要尝鲜新功能但需要相对稳定性的用户。
 * **下载地址：**
-    * [GitHub Releases (Pre-release)](https://github.com/SaeedX302/Sidelo-Installer/releases)
+    * [GitHub Releases (Pre-release)](https://github.com/saeed-io/Sidelo-Installer/releases)
 
 ### 3. 开发版 (Dev Builds / CI)
 由 `dev` 分支自动构建。包含绝对最新的代码。
 * **适用人群：** 测试特定的 Bug 修复或最前沿的功能。
-* **下载地址：** [GitHub Actions Artifacts](https://github.com/SaeedX302/Sidelo-Installer/actions/workflows/auto-preview-dev.yml)
+* **下载地址：** [GitHub Actions Artifacts](https://github.com/saeed-io/Sidelo-Installer/actions/workflows/auto-preview-dev.yml)
