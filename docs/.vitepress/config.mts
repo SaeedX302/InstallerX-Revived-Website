@@ -1,92 +1,48 @@
 import { defineConfig } from 'vitepress'
-
-const SITE_URL = 'https://sidelo.tsunstudio.cv/'
-
-function pageCanonicalUrl(page: string): string {
-  const normalized = page.replace(/\\/g, '/')
-  if (normalized === '404.md' || normalized === 'index.md') return SITE_URL
-  if (normalized.endsWith('/index.md')) {
-    return SITE_URL + normalized.slice(0, -'index.md'.length)
-  }
-  return SITE_URL + normalized.replace(/\.md$/, '.html')
-}
+import { pageHead, SITE_URL } from './seo'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  // --- 全局通用配置 (Global Config) ---
   head: [
     ['meta', { charset: 'utf-8' }],
     ['meta', { name: 'viewport', content: 'width=device-width, initial-scale=1' }],
     ['meta', { name: 'theme-color', content: '#111111' }],
-
-    // SEO Meta Tags
-    ['meta', { name: 'keywords', content: 'Sidelo, Sidelo Installer, Android installer, APK installer, XAPK, APKS, package manager' }],
     ['meta', { name: 'author', content: 'TSun Studio' }],
     ['meta', { name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' }],
-    ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Sidelo Installer' }],
-    ['meta', { property: 'og:description', content: 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.' }],
-    ['meta', { property: 'og:image', content: 'https://sidelo.tsunstudio.cv/sidelo-logo.png' }],
-    ['meta', { property: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { property: 'twitter:title', content: 'Sidelo Installer' }],
-    ['meta', { property: 'twitter:description', content: 'Install. Manage. Control.' }],
-    ['meta', { property: 'twitter:image', content: 'https://sidelo.tsunstudio.cv/sidelo-logo.png' }],
-
-    // Preconnect to external resources
     ['link', { rel: 'preconnect', href: 'https://github.com' }],
     ['link', { rel: 'dns-prefetch', href: 'https://github.com' }],
-
-    // Icon
     ['link', { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' }],
     ['link', { rel: 'icon', href: '/favicon.png', type: 'image/png' }],
     ['link', { rel: 'shortcut icon', href: '/favicon.png' }],
     ['link', { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }],
-
-    // JSON-LD Structured Data
-    ['script', { type: 'application/ld+json' }, JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'SoftwareApplication',
-      'name': 'Sidelo Installer',
-      'description': 'Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.',
-      'applicationCategory': 'UtilitiesApplication',
-      'operatingSystem': 'Android',
-      'url': 'https://sidelo.tsunstudio.cv/',
-      'image': 'https://sidelo.tsunstudio.cv/sidelo-logo.png',
-      'author': {
-        '@type': 'Organization',
-        'name': 'TSun Studio'
-      }
-    })],
-
-    // Sitemap and RSS feed links
     ['link', { rel: 'sitemap', href: '/sitemap.xml' }]
   ],
   base: '/',
-  title: "Sidelo",
-  description: "Sidelo Installer: A modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.",
+  title: 'Sidelo',
+  titleTemplate: ':title | Sidelo',
+  description:
+    'Sidelo, also called Sidelo Installer, is an open-source Android package installer for APK, APKS, APKM and XAPK files.',
 
   sitemap: {
-    hostname: 'https://sidelo.tsunstudio.cv/',
+    hostname: SITE_URL,
     lastmodDateOnly: false
   },
 
   lastUpdated: true,
 
-  transformHead({ page }) {
-    const url = pageCanonicalUrl(page)
-    return [
-      ['meta', { property: 'og:url', content: url }],
-      ['meta', { property: 'twitter:url', content: url }],
-      ['link', { rel: 'canonical', href: url }]
-    ]
+  transformHead({ page, title, description }) {
+    return pageHead({
+      page,
+      title,
+      description:
+        description ||
+        'Sidelo, also called Sidelo Installer, is an open-source Android package installer for APK, APKS, APKM and XAPK files.'
+    })
   },
 
-  // 默认语言 (当不匹配任何路径时)
   lang: 'en-US',
 
   themeConfig: {
-    // 全局共享的主题配置 (Logo, 社交链接, 搜索)
-    // 这些不需要根据语言改变
     logo: '/favicon.svg',
     siteTitle: 'Sidelo',
     socialLinks: [
@@ -119,32 +75,38 @@ export default defineConfig({
     }
   },
 
-  // --- 多语言配置 (Locales) ---
   locales: {
-    // === 英文 (默认根目录) ===
     root: {
       label: 'English',
       lang: 'en',
       themeConfig: {
-        // 英文导航栏
         nav: [
           { text: 'Home', link: '/' },
           { text: 'Guide', link: '/guide/intro' },
+          { text: 'Fix installs', link: '/guide/troubleshooting' },
           { text: 'Download', link: 'https://github.com/Saeed-io/Sidelo-Installer/releases' }
         ],
 
-        // 英文侧边栏
         sidebar: [
           {
             text: 'Recent Updates',
-            items: [{ text: '26.09 Highlights', link: '/guide/recent-updates' }]
+            items: [{ text: '1.0.0 Highlights', link: '/guide/recent-updates' }]
           },
           {
             text: 'User Guide',
             items: [
               { text: 'What is Sidelo Installer?', link: '/guide/intro' },
               { text: 'Installation', link: '/guide/installation' },
-              { text: 'Quick Start', link: '/guide/quick-start' }
+              { text: 'Quick Start', link: '/guide/quick-start' },
+              { text: 'Install APK, XAPK, APKS, APKM', link: '/guide/install-apk-xapk-apks-apkm' }
+            ]
+          },
+          {
+            text: 'Fix install problems',
+            items: [
+              { text: 'Troubleshooting', link: '/guide/troubleshooting' },
+              { text: 'Package installer not working', link: '/guide/package-installer-not-working' },
+              { text: 'APK not installing', link: '/guide/apk-not-installing' }
             ]
           },
           {
@@ -171,13 +133,11 @@ export default defineConfig({
           }
         ],
 
-        // 英文页脚
         footer: {
           message: 'Released under the GPL-3.0 License.',
           copyright: 'Sidelo by TSun Studio.'
         },
 
-        // 英文界面文字
         docFooter: {
           prev: 'Previous Page',
           next: 'Next Page'
@@ -189,36 +149,41 @@ export default defineConfig({
       }
     },
 
-    // === 中文 (位于 /zh/ 目录) ===
     zh: {
       label: '简体中文',
       lang: 'zh',
-      link: '/zh/', // 这里对应 docs/zh/ 目录
-
-      // 中文特定的 SEO 信息
-      title: "Sidelo",
-      description: "Sidelo Installer：现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。",
+      link: '/zh/',
+      title: 'Sidelo',
+      description: 'Sidelo（也称 Sidelo Installer）是一款开源 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。',
 
       themeConfig: {
-        // 中文导航栏
         nav: [
           { text: '首页', link: '/zh/' },
           { text: '指南', link: '/zh/guide/intro' },
+          { text: '安装故障', link: '/zh/guide/troubleshooting' },
           { text: '下载', link: 'https://github.com/Saeed-io/Sidelo-Installer/releases' }
         ],
 
-        // 中文侧边栏 (链接路径都要加 /zh/ 前缀)
         sidebar: [
           {
             text: '近期更新',
-            items: [{ text: '26.09 主要变化', link: '/zh/guide/recent-updates' }]
+            items: [{ text: '1.0.0 主要变化', link: '/zh/guide/recent-updates' }]
           },
           {
             text: '用户指南',
             items: [
               { text: '什么是 Sidelo Installer?', link: '/zh/guide/intro' },
               { text: '安装指南', link: '/zh/guide/installation' },
-              { text: '快速开始', link: '/zh/guide/quick-start' }
+              { text: '快速开始', link: '/zh/guide/quick-start' },
+              { text: '安装 APK / XAPK / APKS / APKM', link: '/zh/guide/install-apk-xapk-apks-apkm' }
+            ]
+          },
+          {
+            text: '安装故障排查',
+            items: [
+              { text: '故障排查', link: '/zh/guide/troubleshooting' },
+              { text: '软件包安装器无法使用', link: '/zh/guide/package-installer-not-working' },
+              { text: 'APK 无法安装', link: '/zh/guide/apk-not-installing' }
             ]
           },
           {
@@ -245,13 +210,11 @@ export default defineConfig({
           }
         ],
 
-        // 中文页脚
         footer: {
           message: '基于 GPL-3.0 协议发布',
           copyright: 'Sidelo by TSun Studio。'
         },
 
-        // 中文界面文字本地化
         docFooter: {
           prev: '上一页',
           next: '下一页'

@@ -1,17 +1,15 @@
 ---
-title: Installation Guide for Sidelo Installer
-description: Step-by-step installation guide for Sidelo Installer Android APK installer
+title: Install Sidelo Installer on Android
+description: "Download and install Sidelo 1.0.0, the open-source Android APK installer. Package id io.sidelo.installer. Requires Android 8.0 or newer."
 ---
 
 # Installation
 
+Sidelo, also called Sidelo Installer, is published as a single APK. The current release is 1.0.0.
+
 ## Supported Versions
 
-::: warning Android 8.0 / 8.1 support
-26.09 will be the last version to support Android 8.0 and 8.1. Subsequent versions will require Android 9 or later.
-:::
-
-Sidelo Installer is designed for modern Android systems but maintains backward compatibility.
+Sidelo Installer is designed for modern Android systems but maintains backward compatibility. Sidelo 1.0.0 requires Android 8.0 (SDK 26) or newer.
 
 | Android Version | SDK Level | Support Status | Note |
 | :--- | :--- | :--- | :--- |

@@ -1,5 +1,5 @@
-# robots.txt for Sidelo Installer Documentation
-# Allow search engines to crawl the entire site
+# robots.txt for the Sidelo website
+# Canonical host: https://sidelo.tsunstudio.cv/
 
 User-agent: *
 Allow: /
@@ -7,8 +7,4 @@ Disallow: /.vitepress/
 Disallow: /.git/
 Disallow: /node_modules/
 
-# Crawl delay for bots
-Crawl-delay: 1
-
-# Specify sitemap location
 Sitemap: https://sidelo.tsunstudio.cv/sitemap.xml

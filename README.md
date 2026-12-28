@@ -1,8 +1,8 @@
 # Sidelo Website
 
-This repository contains the documentation website for **Sidelo Installer**, built with [VitePress](https://vitepress.dev/).
+This repository contains the website for **Sidelo**, also called **Sidelo Installer**, built with [VitePress](https://vitepress.dev/).
 
-Sidelo by TSun Studio.
+Sidelo by TSun Studio. Sidelo is an open-source Android package installer for APK, APKS, APKM and XAPK files.
 
 - Documentation site: https://sidelo.tsunstudio.cv/
 - Website repository: https://github.com/Saeed-io/Sidelo-Installer-Website
@@ -20,6 +20,7 @@ The site includes:
 - Simplified Chinese documentation
 - A custom VitePress theme with a product landing page and unified docs styling
 - User guides and installation instructions
+- Troubleshooting guides for a broken Android package installer and APK install failures
 - Feature explanations and FAQ pages
 
 ## Development

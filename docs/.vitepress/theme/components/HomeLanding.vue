@@ -157,6 +157,18 @@ function href(path: string) {
       <p class="ix-note">{{ copy.supportNote }}</p>
     </section>
 
+    <section class="ix-section" aria-labelledby="ix-help-title">
+      <p class="ix-kicker">{{ copy.helpEyebrow }}</p>
+      <h2 id="ix-help-title">{{ copy.helpTitle }}</h2>
+      <p class="ix-section-lead">{{ copy.helpLead }}</p>
+      <div class="ix-docs-grid">
+        <a v-for="item in copy.helpLinks" :key="item.href" class="ix-doc-link" :href="href(item.href)">
+          <strong>{{ item.title }}</strong>
+          <span>{{ item.body }}</span>
+        </a>
+      </div>
+    </section>
+
     <section class="ix-section" aria-labelledby="ix-docs-title">
       <p class="ix-kicker">{{ copy.docsEyebrow }}</p>
       <h2 id="ix-docs-title">{{ copy.docsTitle }}</h2>

@@ -1,6 +1,6 @@
 ---
 title: System Integration - Sidelo Installer
-description: Integrate Sidelo Installer with your Android system for seamless app installation
+description: "Lock Sidelo as the default Android package installer, use InxLocker, or run Sidelo as the system package manager."
 ---
 
 # System Integration

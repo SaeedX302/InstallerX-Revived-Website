@@ -1,6 +1,6 @@
 ---
 title: App Settings - Sidelo Installer
-description: Configure app settings in Sidelo Installer for optimal installation experience
+description: "Configure Sidelo Installer themes, installer behavior, notifications, and uninstall settings."
 ---
 
 # App Settings

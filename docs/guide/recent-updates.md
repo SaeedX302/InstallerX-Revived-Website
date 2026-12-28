@@ -1,11 +1,11 @@
 ---
-title: Recent Updates - Sidelo Installer
-description: Major improvements in Sidelo Installer from 26.05 to 26.09
+title: Sidelo 1.0.0 updates
+description: "Highlights in Sidelo Installer 1.0.0, including the unified APK, network controls, signature checks, and installer locking changes."
 ---
 
 # Recent Updates
 
-Explore the major improvements in Sidelo Installer from 26.05 to 26.09. See the linked guides for details on using each feature.
+Sidelo 1.0.0 is the current release. The notes below describe the installer features carried into this release. See the linked guides for details on using each feature.
 
 ::: tip Simplified installation
 The online and offline packages are now unified into a single APK.

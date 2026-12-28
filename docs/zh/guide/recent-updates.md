@@ -1,11 +1,11 @@
 ---
-title: 近期更新 - Sidelo Installer
-description: Sidelo Installer 从 26.05 到 26.09 的主要改进
+title: Sidelo 1.0.0 更新
+description: "Sidelo Installer 1.0.0 的主要变化，包括统一 APK、联网控制、签名检查和安装器锁定调整。"
 ---
 
 # 近期更新
 
-了解 Sidelo Installer 从 26.05 到 26.09 的主要改进。各项功能的详细使用方法请参阅对应指南。
+Sidelo 1.0.0 是当前版本。以下内容说明带入该版本的安装器功能。各项功能的详细使用方法请参阅对应指南。
 
 ::: tip 简化安装
 联网版和离线版现已合并为一个 APK。

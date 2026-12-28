@@ -5,7 +5,7 @@ description: 排查 Sidelo Installer 安装、卸载、授权和模块刷写错�
 
 # 常见异常处理
 
-本页说明 Sidelo 常见错误及建议处理方式。反馈问题时，请提供设备型号、Android 与 ROM 版本、Sidelo 版本、授权器类型、操作步骤，以及 logcat 或 LogFox 日志。
+本页说明 Sidelo 常见错误及建议处理方式。如果系统软件包安装器正在崩溃，或 Android 在打开 Sidelo 之前就提示应用未安装，请先阅读 [Android 安装故障排查](./troubleshooting.md)。反馈问题时，请提供设备型号、Android 与 ROM 版本、Sidelo 版本、授权器类型、操作步骤，以及 logcat 或 LogFox 日志。
 
 AOSP 参考：安装失败码主要来自 [`PackageManager.java`][aosp-pm] 中的 `INSTALL_FAILED_*` 常量；通过 `PackageInstaller` 会话返回的现代状态可参考 [`PackageInstaller.java`][aosp-pi]；卸载失败码主要来自 [`PackageManager.java`][aosp-pm] 中的 `DELETE_FAILED_*` 常量。
 

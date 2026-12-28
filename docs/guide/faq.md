@@ -1,9 +1,29 @@
 ---
-title: FAQ - Frequently Asked Questions
-description: Common questions and answers about Sidelo Installer installation and usage
+title: FAQ - Sidelo Installer
+description: "Answers about Sidelo, also called Sidelo Installer: APK installs, Shizuku or Root requirements, and what the app cannot fix."
 ---
 
 # FAQ
+
+## What is Sidelo?
+
+Sidelo, also called Sidelo Installer, is an open-source Android package installer from TSun Studio. It installs APK, APKS, APKM and XAPK files. The Android package id is `io.sidelo.installer`. The current release is 1.0.0. See [What is Sidelo Installer?](./intro.md).
+
+## Can Sidelo fix a broken or incompatible APK?
+
+No. Sidelo cannot repair a corrupted APK, make an incompatible package compatible, or install an update signed with a different certificate. Download a complete package that matches the device and the installed app signature. Start with [APK not installing](./apk-not-installing.md) if Android reports App not installed, a parse error, or an invalid package.
+
+## Does Sidelo bypass Play Protect or other Android security checks?
+
+No. Sidelo uses Android package installation APIs. Play Protect, unknown-app permissions, and OEM security prompts still apply. Only install packages you trust.
+
+## When do I need Shizuku or root?
+
+Basic installs work as a normal user app after you grant install permission. Silent installs, installer locking, custom installer package names, and many downgrade paths need Shizuku, Root, or another privileged authorizer. See [Quick start](./quick-start.md).
+
+## The system Package installer keeps stopping. What should I do?
+
+Restart the phone, clear the system Package installer cache, free storage, and retry. If the APK is valid and only the stock installer UI is failing, you can open the same file with Sidelo. Details: [Package installer not working](./package-installer-not-working.md).
 
 ::: info 📝 Before Reporting Issues
 Please read the FAQ below before reporting bugs.

@@ -1,6 +1,6 @@
 ---
 title: Quick Start Guide - Sidelo Installer
-description: Get started with Sidelo Installer in minutes. Learn basic setup and core features
+description: "Get started with Sidelo Installer in minutes. Learn permissions, Home, Profiles, Settings, and install modes."
 ---
 
 # Getting Started

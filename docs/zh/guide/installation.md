@@ -1,12 +1,15 @@
+---
+title: 安装 Sidelo Installer
+description: "下载并安装 Sidelo 1.0.0，这是一款开源 Android APK 安装器。应用包名为 io.sidelo.installer，需要 Android 8.0 或更高版本。"
+---
+
 # 安装指南
+
+Sidelo（也称 Sidelo Installer）以单个 APK 发布。当前版本为 1.0.0。
 
 ## 支持的版本
 
-::: warning Android 8.0 / 8.1 支持说明
-26.09 将是最后一个支持 Android 8.0 和 8.1 的版本。后续版本的最低系统要求将提高至 Android 9。
-:::
-
-Sidelo Installer 专为现代 Android 系统设计，同时也保持了向后兼容性。
+Sidelo Installer 专为现代 Android 系统设计，同时也保持了向后兼容性。Sidelo 1.0.0 需要 Android 8.0（SDK 26）或更高版本。
 
 | Android 版本 | SDK 等级 | 支持状态 | 备注 |
 | :--- | :--- | :--- | :--- |
