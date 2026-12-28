@@ -1,5 +1,5 @@
 ---
-title: 应用设置 - Sidelo Installer
+title: 应用设置
 description: 配置 Sidelo Installer 的主题、安装器、卸载器和全局行为
 ---
 

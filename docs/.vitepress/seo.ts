@@ -108,7 +108,7 @@ const FAQ_EN: FaqItem[] = [
   },
   {
     q: 'Can Sidelo fix a broken or incompatible APK?',
-    a: 'No. Sidelo cannot repair a corrupted APK, make an incompatible package compatible, or install an update signed with a different certificate. Download a complete package that matches the device and the installed app signature.'
+    a: 'No. Sidelo cannot repair a corrupted APK or make an incompatible package compatible. On a stock Android system, an update signed with a different certificate is blocked. Download a complete package that matches the device and the installed app signature.'
   },
   {
     q: 'Does Sidelo bypass Play Protect or other Android security checks?',
@@ -131,7 +131,7 @@ const FAQ_ZH: FaqItem[] = [
   },
   {
     q: 'Sidelo 能修复损坏或不兼容的 APK 吗？',
-    a: '不能。Sidelo 无法修复损坏的安装包，也无法让不兼容的软件包变得兼容，或安装签名不一致的更新。请重新下载完整且与设备和已安装应用签名匹配的安装包。'
+    a: '不能。Sidelo 无法修复损坏的安装包，也无法让不兼容的软件包变得兼容。在未修改的 Android 系统上，签名不一致的更新会被拦截。请重新下载完整且与设备和已安装应用签名匹配的安装包。'
   },
   {
     q: 'Sidelo 能绕过 Play Protect 或其他系统安全检查吗？',
@@ -198,7 +198,7 @@ const HOWTO: Record<string, { en: { name: string; description: string; steps: Ho
         { name: 'Download the package again', text: 'A truncated or renamed file often causes App not installed, Package appears to be invalid, or Parse error.' },
         { name: 'Confirm compatibility', text: 'Match the APK to the phone CPU architecture and Android version. An incompatible package cannot be forced to install.' },
         { name: 'Allow installs from the source app', text: 'On Android 8 and later, grant Install unknown apps to the browser or file manager that opened the APK.' },
-        { name: 'Resolve signature conflicts', text: 'If the same app is already installed with a different signature, uninstall it first. That removes app data.' },
+        { name: 'Resolve signature conflicts', text: 'If you are updating the same app from the same publisher, download the official update. If the installed app uses a different signature, uninstall it first. That removes app data.' },
         { name: 'Retry with Sidelo if the stock installer fails', text: 'If the file is valid and the system installer UI is the problem, open the APK, APKS, APKM, or XAPK with Sidelo Installer.' }
       ]
     },
@@ -209,7 +209,7 @@ const HOWTO: Record<string, { en: { name: string; description: string; steps: Ho
         { name: '重新下载安装包', text: '下载不完整或被改名的文件，常常会提示应用未安装、安装包似乎无效或解析软件包时出现问题。' },
         { name: '确认兼容性', text: '让 APK 匹配手机 CPU 架构和 Android 版本。不兼容的安装包无法被强制安装。' },
         { name: '允许来源应用安装未知应用', text: 'Android 8 及以上需要给打开 APK 的浏览器或文件管理器授予安装未知应用权限。' },
-        { name: '处理签名冲突', text: '如果设备上已有同包名但签名不同的应用，需要先卸载。卸载会删除应用数据。' },
+        { name: '处理签名冲突', text: '如果这是同一发布者的同一应用更新，请下载官方更新。如果已安装应用使用不同签名，需要先卸载。卸载会删除应用数据。' },
         { name: '系统安装器失败时再用 Sidelo 重试', text: '如果文件有效、问题出在系统安装器界面，可用 Sidelo Installer 打开 APK、APKS、APKM 或 XAPK。' }
       ]
     }
@@ -222,7 +222,7 @@ const HOWTO: Record<string, { en: { name: string; description: string; steps: Ho
         { name: 'Download Sidelo', text: 'Install Sidelo Installer 1.0.0 from the official GitHub Releases page.' },
         { name: 'Grant install permission', text: 'Allow Sidelo to install unknown apps, plus notifications and file access when the app asks.' },
         { name: 'Open the package', text: 'Open the APK, APKS, APKM, or XAPK from Files or the browser and choose Sidelo.' },
-        { name: 'Confirm the install', text: 'Review the app name, version, and permissions, then confirm. Privileged silent installs need Shizuku or Root.' }
+        { name: 'Confirm the install', text: 'Review the app name, version, and permissions, then confirm. As a normal user app, silent installs need Shizuku or Root. When Sidelo runs as the system package installer, it can install silently without an extra authorizer.' }
       ]
     },
     zh: {
@@ -232,7 +232,7 @@ const HOWTO: Record<string, { en: { name: string; description: string; steps: Ho
         { name: '下载 Sidelo', text: '从官方 GitHub Releases 安装 Sidelo Installer 1.0.0。' },
         { name: '授予安装权限', text: '允许 Sidelo 安装未知应用，并在应用请求时授予通知和文件访问权限。' },
         { name: '打开安装包', text: '从文件管理或浏览器打开 APK、APKS、APKM 或 XAPK，并选择 Sidelo。' },
-        { name: '确认安装', text: '核对应用名称、版本和权限后确认安装。静默安装需要 Shizuku 或 Root。' }
+        { name: '确认安装', text: '核对应用名称、版本和权限后确认安装。作为普通用户应用时，静默安装需要 Shizuku 或 Root。当 Sidelo 作为系统软件包安装器运行时，无需额外授权器也可以静默安装。' }
       ]
     }
   }

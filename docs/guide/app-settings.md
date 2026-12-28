@@ -1,5 +1,5 @@
 ---
-title: App Settings - Sidelo Installer
+title: App Settings
 description: "Configure Sidelo Installer themes, installer behavior, notifications, and uninstall settings."
 ---
 

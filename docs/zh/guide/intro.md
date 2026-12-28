@@ -35,7 +35,7 @@ Sidelo Installer 优先考虑稳定性和安全性。它避免在标准操作中
 * **安装标记 (Install Flags):** 自定义安装标记（例如为特定用户安装、分配受限权限）。
 * **应用黑名单:** 禁止安装特定的包名或 SharedUID。
 
-静默安装、锁定安装器和多项高级标记需要 Shizuku、Root 或其他特权授权器。参见 [快速开始](./quick-start.md)。
+作为普通用户应用时，静默安装需要 Shizuku 或 Root。当 Sidelo 作为系统软件包安装器运行时，无需额外授权器也可以静默安装。锁定安装器可以使用 Shizuku、Root 或 Dhizuku。其他多项高级标记仍需要 Shizuku 或 Root。参见 [快速开始](./quick-start.md)。
 
 ## 支持版本
 

@@ -30,13 +30,17 @@ export default defineConfig({
 
   lastUpdated: true,
 
-  transformHead({ page, title, description }) {
-    return pageHead({
-      page,
+  transformPageData(pageData) {
+    const rawTitle = pageData.title || 'Sidelo'
+    const title = rawTitle.endsWith(' | Sidelo') ? rawTitle : `${rawTitle} | Sidelo`
+    const description =
+      pageData.description ||
+      'Sidelo, also called Sidelo Installer, is an open-source Android package installer for APK, APKS, APKM and XAPK files.'
+
+    pageData.frontmatter.head = pageHead({
+      page: pageData.relativePath,
       title,
-      description:
-        description ||
-        'Sidelo, also called Sidelo Installer, is an open-source Android package installer for APK, APKS, APKM and XAPK files.'
+      description
     })
   },
 

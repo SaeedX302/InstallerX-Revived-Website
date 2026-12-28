@@ -53,7 +53,7 @@ XAPK files may include OBB or other extra data. Sidelo is a package installer; i
 
 You can use Sidelo as a normal app: open a package, review it, and confirm. Locking Sidelo as the default installer is optional and depends on the ROM. Some OEMs block third-party default installers. See [System integration](./system-integration.md).
 
-Silent installs, custom installer package names, and several advanced flags need **Shizuku or Root**. Without a privileged authorizer, Android still asks you to confirm the install.
+As a normal user app, silent installs need **Shizuku or Root**. When Sidelo runs as the system package installer, it can install silently without an extra authorizer. Custom installer package names and several advanced flags still need Shizuku or Root. Without a privileged authorizer, a normal user-app install still asks you to confirm.
 
 ## Limits
 

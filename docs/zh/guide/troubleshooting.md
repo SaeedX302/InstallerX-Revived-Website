@@ -32,7 +32,7 @@ APK 无法安装时，先确认具体错误。安装器崩溃、下载不完整�
 - 需要直接安装 APKS、APKM 或 XAPK，而不先手动解压。
 - 希望在确认安装前查看权限预览。
 
-Sidelo 1.0.0 的应用包名是 `io.sidelo.installer`。请从 [GitHub Releases](https://github.com/Saeed-io/Sidelo-Installer/releases) 下载。普通安装在授予安装权限后即可完成。静默安装、锁定默认安装器和多项高级标记需要 [Shizuku 或 Root](./quick-start.md)。
+Sidelo 1.0.0 的应用包名是 `io.sidelo.installer`。请从 [GitHub Releases](https://github.com/Saeed-io/Sidelo-Installer/releases) 下载。普通安装在授予安装权限后即可完成。作为普通用户应用时，静默安装需要 [Shizuku 或 Root](./quick-start.md)。当 Sidelo 作为系统软件包安装器运行时，无需额外授权器也可以静默安装。锁定默认安装器可以使用 Shizuku、Root 或 Dhizuku。其他多项高级标记仍需要 Shizuku 或 Root。
 
 ## Sidelo 无法处理的情况
 

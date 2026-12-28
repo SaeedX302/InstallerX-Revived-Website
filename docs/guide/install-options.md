@@ -1,5 +1,5 @@
 ---
-title: Install Options & Parameters - Sidelo Installer
+title: Install Options & Parameters
 description: Customize installation parameters and options for advanced control over app installation
 ---
 

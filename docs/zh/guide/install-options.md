@@ -1,5 +1,5 @@
 ---
-title: 安装选项与参数 - Sidelo Installer
+title: 安装选项与参数
 description: 了解 Sidelo Installer 可配置的 Android 安装标志位
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: System Integration - Sidelo Installer
+title: System Integration
 description: "Lock Sidelo as the default Android package installer, use InxLocker, or run Sidelo as the system package manager."
 ---
 

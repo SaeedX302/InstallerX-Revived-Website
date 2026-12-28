@@ -72,7 +72,7 @@ Use [Sidelo Installer](./intro.md) when:
 - The stock confirmation screen never appears.
 - You need to install APKS, APKM, or XAPK files that the stock installer does not handle.
 
-Sidelo sends the install through Android package-installation APIs. It does not repair a broken Package Manager service, and it cannot install a corrupt or incompatible APK.
+Sidelo sends the install through Android package-installation APIs. It does not repair a broken Package Manager service, and it cannot install a corrupt or incompatible APK. As a normal user app, Sidelo still depends on Android's confirmation flow. If that system confirmation component is the part that is crashing, opening the APK with Sidelo may still fail. Avoiding that confirmation screen needs a working silent-install path, such as Shizuku or Root, or Sidelo running as the system package installer.
 
 To try it:
 
@@ -81,7 +81,7 @@ To try it:
 3. Open the failing APK and choose **Sidelo**.
 4. Grant install permission when Android asks.
 
-Silent installs and locking Sidelo as the default installer need a privileged authorizer such as Shizuku or Root. See [Quick start](./quick-start.md) and [System integration](./system-integration.md).
+As a normal user app, silent installs need Shizuku or Root. Locking Sidelo as the default installer can use Shizuku, Root, or Dhizuku. See [Quick start](./quick-start.md) and [System integration](./system-integration.md).
 
 ## If installs still fail
 

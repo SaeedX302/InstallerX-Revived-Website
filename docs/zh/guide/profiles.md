@@ -1,5 +1,5 @@
 ---
-title: 用户配置文件 - Sidelo Installer
+title: 用户配置文件
 description: 使用配置文件和作用域控制 Sidelo Installer 的安装行为
 ---
 

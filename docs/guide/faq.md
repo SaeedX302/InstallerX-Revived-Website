@@ -1,5 +1,5 @@
 ---
-title: FAQ - Sidelo Installer
+title: FAQ
 description: "Answers about Sidelo, also called Sidelo Installer: APK installs, Shizuku or Root requirements, and what the app cannot fix."
 ---
 
@@ -11,7 +11,7 @@ Sidelo, also called Sidelo Installer, is an open-source Android package installe
 
 ## Can Sidelo fix a broken or incompatible APK?
 
-No. Sidelo cannot repair a corrupted APK, make an incompatible package compatible, or install an update signed with a different certificate. Download a complete package that matches the device and the installed app signature. Start with [APK not installing](./apk-not-installing.md) if Android reports App not installed, a parse error, or an invalid package.
+No. Sidelo cannot repair a corrupted APK or make an incompatible package compatible. On a stock Android system, an update signed with a different certificate is blocked. Download a complete package that matches the device and the installed app signature. Start with [APK not installing](./apk-not-installing.md) if Android reports App not installed, a parse error, or an invalid package.
 
 ## Does Sidelo bypass Play Protect or other Android security checks?
 

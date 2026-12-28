@@ -1,5 +1,5 @@
 ---
-title: Laboratory - Experimental Features in Sidelo Installer
+title: Laboratory
 description: Explore experimental features and advanced options in Sidelo Laboratory
 ---
 

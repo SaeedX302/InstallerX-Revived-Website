@@ -34,7 +34,7 @@ Sidelo is useful when:
 - You need to install split packages such as APKS, APKM, or XAPK without extracting them first.
 - You want a dedicated Android package installer with a permission preview before you confirm.
 
-Sidelo 1.0.0 uses the package id `io.sidelo.installer`. Download it from [GitHub Releases](https://github.com/Saeed-io/Sidelo-Installer/releases). Basic installs work after you grant install permission. Silent installs, default-installer locking, and several advanced flags need [Shizuku or Root](./quick-start.md).
+Sidelo 1.0.0 uses the package id `io.sidelo.installer`. Download it from [GitHub Releases](https://github.com/Saeed-io/Sidelo-Installer/releases). Basic installs work after you grant install permission. As a normal user app, silent installs need [Shizuku or Root](./quick-start.md). When Sidelo runs as the system package installer, it can install silently without an extra authorizer. Default-installer locking can use Shizuku, Root, or Dhizuku. Several other advanced flags still need Shizuku or Root.
 
 ## When Sidelo cannot help
 

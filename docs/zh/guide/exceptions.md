@@ -1,5 +1,5 @@
 ---
-title: 异常处理 - Sidelo Installer
+title: 异常处理
 description: 排查 Sidelo Installer 安装、卸载、授权和模块刷写错误
 ---
 

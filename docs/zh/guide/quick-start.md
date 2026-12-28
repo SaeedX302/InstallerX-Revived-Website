@@ -1,5 +1,5 @@
 ---
-title: 快速开始 - Sidelo Installer
+title: 快速开始
 description: "几分钟内开始使用 Sidelo Installer。了解权限、主页、配置、设置和安装模式。"
 ---
 

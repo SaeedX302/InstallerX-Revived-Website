@@ -1,5 +1,5 @@
 ---
-title: Exceptions & Error Handling - Sidelo Installer
+title: Exceptions & Error Handling
 description: "Troubleshoot Sidelo Installer analysis, install, uninstall, and authorizer errors after an APK fails to install."
 ---
 

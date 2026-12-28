@@ -35,7 +35,7 @@ For enthusiasts, Sidelo Installer offers features not found in standard installe
 * **Install Flags:** Customize installation flags (e.g., install for specific users, allocate restricted permissions).
 * **Package Blacklist:** Prevent specific packages or SharedUIDs from being installed.
 
-Silent installs, installer locking, and several of these advanced flags need Shizuku, Root, or another privileged authorizer. See [Quick start](./quick-start.md).
+As a normal user app, silent installs need Shizuku or Root. When Sidelo runs as the system package installer, it can install silently without an extra authorizer. Installer locking can use Shizuku, Root, or Dhizuku. Several other advanced flags still need Shizuku or Root. See [Quick start](./quick-start.md).
 
 ## Supported Versions
 

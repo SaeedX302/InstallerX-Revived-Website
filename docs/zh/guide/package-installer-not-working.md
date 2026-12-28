@@ -72,7 +72,7 @@ Galaxy Store 和 Play 商店更新，与侧载 APK 不是同一条路径。Play 
 - 系统确认界面始终不出现。
 - 需要安装系统安装器无法处理的 APKS、APKM 或 XAPK。
 
-Sidelo 通过 Android 的软件包安装接口提交安装。它不能修复损坏的软件包管理服务，也不能安装损坏或不兼容的 APK。
+Sidelo 通过 Android 的软件包安装接口提交安装。它不能修复损坏的软件包管理服务，也不能安装损坏或不兼容的 APK。作为普通用户应用时，Sidelo 仍依赖 Android 的确认流程。如果崩溃的正是这个系统确认组件，用 Sidelo 打开 APK 仍可能失败。要跳过该确认界面，需要可用的静默安装路径，例如 Shizuku 或 Root，或者让 Sidelo 作为系统软件包安装器运行。
 
 可以按这个顺序尝试：
 
@@ -81,7 +81,7 @@ Sidelo 通过 Android 的软件包安装接口提交安装。它不能修复损�
 3. 打开安装失败的 APK，并选择 **Sidelo**。
 4. 在 Android 询问时授予安装权限。
 
-静默安装，以及把 Sidelo 锁定为默认安装器，需要 Shizuku 或 Root 等特权授权器。参见 [快速开始](./quick-start.md) 和 [系统集成](./system-integration.md)。
+作为普通用户应用时，静默安装需要 Shizuku 或 Root。把 Sidelo 锁定为默认安装器可以使用 Shizuku、Root 或 Dhizuku。参见 [快速开始](./quick-start.md) 和 [系统集成](./system-integration.md)。
 
 ## 如果仍然失败
 
