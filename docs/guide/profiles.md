@@ -1,5 +1,5 @@
 ---
-title: Profiles & Scopes - Sidelo Installer
+title: Profiles & Scopes
 description: Learn how to use Profiles and Scopes in Sidelo Installer for advanced installation control
 ---
 

@@ -1,11 +1,11 @@
 ---
-title: Exceptions & Error Handling - Sidelo Installer
-description: Troubleshoot exceptions and errors in Sidelo Installer installation process
+title: Exceptions & Error Handling
+description: "Troubleshoot Sidelo Installer analysis, install, uninstall, and authorizer errors after an APK fails to install."
 ---
 
 # Common Exceptions Handling
 
-This page explains common errors shown by Sidelo and the safest next step. If you report a bug, include your device model, Android and ROM version, Sidelo version, authorizer, operation, and logs from logcat or LogFox.
+This page explains common errors shown by Sidelo and the safest next step. If the system Package installer is crashing, or Android reports App not installed before Sidelo opens, start with [Android installer troubleshooting](./troubleshooting.md). If you report a bug, include your device model, Android and ROM version, Sidelo version, authorizer, operation, and logs from logcat or LogFox.
 
 AOSP reference: install failures mostly map to `INSTALL_FAILED_*` constants in [`PackageManager.java`][aosp-pm]; modern `PackageInstaller` session status values are in [`PackageInstaller.java`][aosp-pi]; uninstall failures mostly map to `DELETE_FAILED_*` constants in [`PackageManager.java`][aosp-pm].
 

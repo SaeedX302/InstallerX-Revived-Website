@@ -41,6 +41,10 @@ export interface HomeCopy {
   docsTitle: string
   docsLead: string
   docsLinks: { title: string; body: string; href: string }[]
+  helpEyebrow: string
+  helpTitle: string
+  helpLead: string
+  helpLinks: { title: string; body: string; href: string }[]
   footerNote: string
   footerLinks: { label: string; href: string; external?: boolean }[]
 }
@@ -48,8 +52,8 @@ export interface HomeCopy {
 export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
   en: {
     kicker: 'Sidelo by TSun Studio',
-    title: 'Install. Manage. Control.',
-    lead: 'Sidelo Installer is a modern, open-source Android package installer supporting APK, APKS, APKM and XAPK files.',
+    title: 'Sidelo Installer',
+    lead: 'Sidelo, also called Sidelo Installer, is an open-source Android package installer for APK, APKS, APKM and XAPK files. Install. Manage. Control.',
     quote: '',
     ctaStart: 'Get started',
     ctaDocs: 'Read the docs',
@@ -187,7 +191,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { version: 'Android 14 – 17', sdk: '34 – 37.0', status: 'Full support', note: 'Recommended for the complete experience.' },
       { version: 'Android 8.0 – 13', sdk: '26 – 33', status: 'Limited support', note: 'Some features depend on the ROM and authorizer.' }
     ],
-    supportNote: '26.09 is the last release that supports Android 8.0 and 8.1. Later versions require Android 9 or newer.',
+    supportNote: 'Sidelo 1.0.0 requires Android 8.0 or newer. Full support starts at Android 14.',
     docsEyebrow: 'Documentation',
     docsTitle: 'Guides for daily use and advanced setups.',
     docsLead: 'Start with installation and quick start, then move into profiles, system integration, and install flags when you need finer control.',
@@ -197,17 +201,27 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { title: 'Profiles & scopes', body: 'Per-source rules, authorizers, flags, and batch installs.', href: '/guide/profiles' },
       { title: 'System integration', body: 'Default installer locking, InxLocker, and system package manager mode.', href: '/guide/system-integration' }
     ],
+    helpEyebrow: 'Install problems',
+    helpTitle: 'When the Android installer is broken or an APK will not install.',
+    helpLead: 'Start with the stock Package installer, then use Sidelo if you need another installer for APK, XAPK, APKS, or APKM files. Sidelo cannot repair a corrupt, incompatible, or wrongly signed package.',
+    helpLinks: [
+      { title: 'Package installer not working', body: 'Package installer stopped, keeps stopping, or fails on Samsung and Xiaomi.', href: '/guide/package-installer-not-working' },
+      { title: 'APK not installing', body: 'App not installed, parse error, invalid package, or incompatible APK.', href: '/guide/apk-not-installing' },
+      { title: 'Install APK, XAPK, APKS, APKM', body: 'Use Sidelo as an Android package installer for split and bundled packages.', href: '/guide/install-apk-xapk-apks-apkm' },
+      { title: 'Troubleshooting hub', body: 'Pick the matching install error and follow the next safe step.', href: '/guide/troubleshooting' }
+    ],
     footerNote: 'Sidelo by TSun Studio. Released under the GPL-3.0 License.',
     footerLinks: [
       { label: 'Guide', href: '/guide/intro' },
+      { label: 'Fix installs', href: '/guide/troubleshooting' },
       { label: 'FAQ', href: '/guide/faq' },
       { label: 'GitHub', href: 'https://github.com/Saeed-io/Sidelo-Installer', external: true }
     ]
   },
   zh: {
     kicker: 'Sidelo by TSun Studio',
-    title: 'Install. Manage. Control.',
-    lead: 'Sidelo Installer 是一款现代、开源的 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。',
+    title: 'Sidelo Installer',
+    lead: 'Sidelo（也称 Sidelo Installer）是一款开源 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。Install. Manage. Control.',
     quote: '',
     ctaStart: '开始了解',
     ctaDocs: '阅读文档',
@@ -345,7 +359,7 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { version: 'Android 14 – 17', sdk: '34 – 37.0', status: '完全支持', note: '推荐使用以获得完整体验。' },
       { version: 'Android 8.0 – 13', sdk: '26 – 33', status: '有限支持', note: '部分功能取决于 ROM 与授权方式。' }
     ],
-    supportNote: '26.09 是最后一个支持 Android 8.0 和 8.1 的版本。后续版本需要 Android 9 或更高。',
+    supportNote: 'Sidelo 1.0.0 需要 Android 8.0 或更高版本。Android 14 起为完整支持。',
     docsEyebrow: '文档',
     docsTitle: '从日常使用到高级部署的完整指南。',
     docsLead: '先阅读安装与快速开始，需要更细控制时再进入配置、系统集成和安装参数。',
@@ -355,9 +369,19 @@ export const HOME_COPY: Record<LocaleKey, HomeCopy> = {
       { title: '用户配置文件', body: '按来源规则、授权器、安装标记与批量安装。', href: '/zh/guide/profiles' },
       { title: '系统集成', body: '默认安装器锁定、InxLocker 与系统包管理器模式。', href: '/zh/guide/system-integration' }
     ],
+    helpEyebrow: '安装问题',
+    helpTitle: '系统安装器异常，或 APK 无法安装时。',
+    helpLead: '先检查系统软件包安装器，再在需要时用 Sidelo 安装 APK、XAPK、APKS 或 APKM。Sidelo 无法修复损坏、不兼容或签名错误的安装包。',
+    helpLinks: [
+      { title: '软件包安装器无法使用', body: '安装器已停止、反复停止，以及三星、小米上的常见情况。', href: '/zh/guide/package-installer-not-working' },
+      { title: 'APK 无法安装', body: '应用未安装、解析错误、安装包无效或不兼容。', href: '/zh/guide/apk-not-installing' },
+      { title: '安装 APK / XAPK / APKS / APKM', body: '用 Sidelo 作为 Android 软件包安装器处理拆分包和捆绑包。', href: '/zh/guide/install-apk-xapk-apks-apkm' },
+      { title: '故障排查入口', body: '按错误类型选择对应说明，并执行下一步安全操作。', href: '/zh/guide/troubleshooting' }
+    ],
     footerNote: 'Sidelo by TSun Studio。遵循 GPL-3.0 协议发布。',
     footerLinks: [
       { label: '指南', href: '/zh/guide/intro' },
+      { label: '安装故障', href: '/zh/guide/troubleshooting' },
       { label: '常见问题', href: '/zh/guide/faq' },
       { label: 'GitHub', href: 'https://github.com/Saeed-io/Sidelo-Installer', external: true }
     ]

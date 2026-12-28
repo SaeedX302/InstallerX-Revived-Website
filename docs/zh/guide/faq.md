@@ -1,4 +1,29 @@
+---
+title: 常见问题
+description: "关于 Sidelo（也称 Sidelo Installer）的常见问题：APK 安装、Shizuku 或 Root 要求，以及应用无法修复的情况。"
+---
+
 # 常见问题 FAQ
+
+## Sidelo 是什么？
+
+Sidelo 也称 Sidelo Installer，是 TSun Studio 推出的开源 Android 软件包安装器，支持 APK、APKS、APKM 与 XAPK。应用包名为 `io.sidelo.installer`。当前版本为 1.0.0。参见 [什么是 Sidelo Installer？](./intro.md)。
+
+## Sidelo 能修复损坏或不兼容的 APK 吗？
+
+不能。Sidelo 无法修复损坏的安装包，也无法让不兼容的软件包变得兼容。在未修改的 Android 系统上，签名不一致的更新会被拦截。请重新下载完整且与设备和已安装应用签名匹配的安装包。如果系统提示应用未安装、解析错误或安装包无效，请先阅读 [APK 无法安装](./apk-not-installing.md)。
+
+## Sidelo 能绕过 Play Protect 或其他系统安全检查吗？
+
+不能。Sidelo 使用 Android 的软件包安装接口。Play Protect、未知应用安装权限和厂商安全提示仍然有效。请只安装你信任的安装包。
+
+## 什么时候需要 Shizuku 或 Root？
+
+普通安装在授予安装权限后即可作为用户应用完成。静默安装、锁定默认安装器、自定义安装器包名，以及许多降级场景需要 Shizuku、Root 或其他特权授权器。参见 [快速开始](./quick-start.md)。
+
+## 系统软件包安装器反复停止怎么办？
+
+先重启手机，清除系统软件包安装器缓存，释放存储空间后重试。如果 APK 有效、只是系统安装器界面失败，可以用 Sidelo 打开同一文件。详见 [软件包安装器无法使用](./package-installer-not-working.md)。
 
 ::: info 📝 反馈问题须知
 在反馈问题之前请先阅读下方常见问题。

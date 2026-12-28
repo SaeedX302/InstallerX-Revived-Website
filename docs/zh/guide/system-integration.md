@@ -1,5 +1,5 @@
 ---
-title: 系统集成 - Sidelo Installer
+title: 系统集成
 description: 将 Sidelo Installer 集成为默认安装器或系统包管理器
 ---
 

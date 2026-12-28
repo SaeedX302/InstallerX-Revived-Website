@@ -1,5 +1,5 @@
 ---
-title: 实验室 - Sidelo Installer
+title: 实验室
 description: 了解 Sidelo Installer 的实验性功能和风险选项
 ---
 

@@ -12,11 +12,14 @@
     "installer",
     "apk",
     "xapk",
-    "package-manager"
+    "apks",
+    "apkm",
+    "package-manager",
+    "sidelo"
   ],
   "author": "TSun Studio",
   "license": "GPL-3.0",
-  "description": "Sidelo Installer documentation.",
+  "description": "Sidelo website and documentation for Sidelo Installer, an open-source Android APK installer.",
   "devDependencies": {
     "@types/node": "^26.6.2",
     "vitepress": "^1.6.4",
